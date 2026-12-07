@@ -1,1 +1,29 @@
 # dev-journey
+
+My public journey from rusty developer to top-tier software engineer, built one project at a time.
+
+## About me
+Hi, I'm Sumanth, a developer based in Bengaluru with [2] years of experience, rebuilding my fundamentals and aiming for [remote / international] roles.
+
+## Roadmap
+- [ ] HTML/CSS (Levels 1 to 5)
+- [ ] JavaScript (DOM, async, closures, events)
+- [ ] DSA in JavaScript
+- [ ] React + TypeScript + Next.js
+- [ ] Node.js + SQL (full-stack)
+- [ ] AI engineering (LLM APIs, RAG, agents, evals)
+
+## Repo structure
+| Folder | What's inside |
+|---|---|
+| `html-css/` | Layout and design projects |
+| `javascript/` | JS build projects |
+| `dsa/` | Data structures and algorithms solutions |
+| `handbook/` | My notes and flashcards after each project |
+| `progress-log.md` | Session-by-session progress |
+
+## Connect
+- GitHub: (https://github.com/SamSumanth6)
+- LinkedIn: (https://www.linkedin.com/in/sumanthv6/)
+
+*This repo is updated as I build. Commit history = proof of work.*
