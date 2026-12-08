@@ -1,0 +1,310 @@
+/* =========================================
+   1. CSS RESET
+========================================= */
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =========================================
+   2. ROOT VARIABLES
+========================================= */
+
+:root {
+  /* Colors */
+  --primary-color: #6366f1;
+  --secondary-color: #8b5cf6;
+
+  --text-color: #111827;
+  --text-muted: #6b7280;
+
+  --background-color: #f3f4f6;
+  --surface-color: #ffffff;
+  --border-color: #e5e7eb;
+
+  /* Typography */
+  --font-family: Arial, sans-serif;
+
+  /* Spacing */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+
+  /* Border Radius */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* =========================================
+   3. HTML DEFAULTS
+========================================= */
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* =========================================
+   4. BODY DEFAULTS
+========================================= */
+
+body {
+  font-family: var(--font-family);
+  color: var(--text-color);
+  background-color: var(--background-color);
+  line-height: 1.5;
+  min-height: 100vh;
+}
+
+/* =========================================
+   5. MEDIA DEFAULTS
+========================================= */
+
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* =========================================
+   6. FORM ELEMENT DEFAULTS
+========================================= */
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+/* =========================================
+   7. LINK DEFAULTS
+========================================= */
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* =========================================
+   8. BUTTON DEFAULTS
+========================================= */
+
+button {
+  cursor: pointer;
+}
+
+/* =========================================
+   9. ACCESSIBILITY
+========================================= */
+
+:focus-visible {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 3px;
+}
+
+/* =========================================
+   10. RESPONSIVE FOUNDATION
+========================================= */
+
+/* Component-specific responsive rules
+   will be added when necessary. */
+
+.page-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: var(--spacing-md);
+}
+
+.profile-card {
+  width: 100%;
+  max-width: 1000px;
+  background-color: var(--surface-color);
+  padding: var(--spacing-lg);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  display: flex;
+  gap: 40px;
+  flex-direction: column;
+}
+
+.profile-image {
+  width: 295px;
+  height: 525px;
+  flex-shrink: 0;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  position: relative;
+}
+
+.profile-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.user-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.user-info h1 {
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--text-color);
+}
+
+.user-info h2 {
+  color: var(--primary-color);
+  font-size: 20px;
+  margin-top: -10px;
+}
+
+.user-info p {
+  color: var(--text-muted);
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.name-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  list-style: none;
+}
+
+.skill-tag {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  background-color: var(--background-color);
+  border-radius: var(--radius-md);
+  color: var(--text-color);
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.action-buttons a {
+  background-color: var(--text-color);
+  color: var(--surface-color);
+  display: flex;
+  align-items: center;
+  padding: 8px 12px;
+  gap: 10px;
+  flex: 1;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.action-buttons .contact-me {
+  background-color: var(--primary-color);
+}
+
+.action-buttons svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.action-buttons a {
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.action-buttons a:hover {
+  transform: translateY(-2px);
+}
+
+.action-buttons .contact-me:hover {
+  background-color: var(--secondary-color);
+}
+
+.profile-content {
+  display: flex;
+  gap: 40px;
+}
+
+.profile-stats {
+  display: flex;
+  justify-content: space-around;
+  border-top: 1px solid var(--border-color);
+  padding-top: var(--spacing-lg);
+  text-align: center;
+}
+
+.profile-stats p {
+  color: var(--text-muted);
+}
+
+.image-caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+
+  padding: 16px;
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.85));
+}
+@media (max-width: 768px) {
+  .profile-content {
+    flex-direction: column;
+  }
+
+  .profile-image {
+    width: 100%;
+    max-width: 340px;
+    height: 340px;
+    margin-inline: auto;
+  }
+
+  .action-buttons {
+    flex-direction: column;
+  }
+
+  .profile-stats {
+    flex-wrap: wrap;
+    gap: var(--spacing-md);
+  }
+
+  .stat-item {
+    flex: 1;
+    min-width: 100px;
+  }
+}
