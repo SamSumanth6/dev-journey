@@ -200,7 +200,7 @@ a {
 }
 
 .card {
-  flex:0 1 400px;
+  flex: 0 1 400px;
   display: flex;
   flex-direction: column;
   background: var(--accent-contrast);
@@ -233,7 +233,7 @@ hr {
 
 .card-features {
   list-style: none; /* Removes default bullets */
-  padding-left: 0;  /* Removes default left indentation */
+  padding-left: 0; /* Removes default left indentation */
 }
 
 .card-features li {
@@ -243,35 +243,101 @@ hr {
 }
 
 .card-features li::before {
-  content: "✓";       /* Unicode checkmark */
+  content: "✓"; /* Unicode checkmark */
   position: absolute;
   left: 0;
-  color: var(--accent);     
+  color: var(--accent);
   font-weight: bold;
 }
 
-.btn-outline{
-    background-color: var(--accent-contrast);
-    color: var(--accent);
-    border: 2px solid var(--accent);
-    text-align: center;
+.btn-outline {
+  background-color: var(--accent-contrast);
+  color: var(--accent);
+  border: 2px solid var(--accent);
+  text-align: center;
 }
 
 .card:nth-child(2) {
-  border:2px solid var(--accent);
-
+  border: 2px solid var(--accent);
 }
 
-.card:nth-child(2) .btn-outline{
+.card:nth-child(2) .btn-outline {
   background-color: var(--accent);
   color: var(--accent-contrast);
-
 }
 
 /* --- Newsletter form --- */
 
-/* --- Footer --- */
+/* --- Newsletter --- */
 
+.newsletter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+
+  width: calc(100% - 32px);
+  min-height: 100px;
+
+  margin: var(--space-5) auto;
+  padding: var(--space-5) var(--space-6);
+}
+
+.newsletter-text h2 {
+  font-size: 1.25rem;
+  margin: 0 0 var(--space-2);
+}
+
+.newsletter-text p {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.newsletter-form {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.newsletter-form input {
+  width: 300px;
+  height: 44px;
+  padding: 0 var(--space-4);
+
+  border: 1px solid var(--border);
+  border-radius: 8px;
+
+  font: inherit;
+}
+
+.newsletter-form button {
+  width: 130px;
+  height: 44px;
+  padding: 0;
+
+  border: none;
+  cursor: pointer;
+  font: inherit;
+}
+
+
+/* --- Footer --- */
+.footer-hr {
+  border: none;
+  border-top: 2px solid var(--border);
+  width: 100%;
+  margin: 20px auto;
+}
+
+.footer p {
+  text-align: center;
+  padding: var(--space-4);
+  color: var(--text-muted);
+}
 /* ==========================================================
    7. MEDIA QUERIES (mobile-first, min-width only)
    ========================================================== */
@@ -283,9 +349,29 @@ hr {
   }
 
   .hero-section {
-    padding-block: var(--space-6);
+    padding-block: var(--space-8);
   }
-}
 
-@media (min-width: 1100px) {
+  .cards {
+    flex-direction: row;
+  }
+
+  .card {
+    flex: 1;
+  }
+
+  .newsletter {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--space-5) var(--space-6);
+  }
+
+  .newsletter-form {
+    flex-direction: row;
+  }
+
+  .newsletter-form input {
+    width: 18rem;
+  }
 }
