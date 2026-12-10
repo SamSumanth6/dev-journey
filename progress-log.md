@@ -9,7 +9,7 @@
 |---|---|---|
 | 1 | Big O Notation | Done |
 | 2 | Analyzing Performance of Arrays and Objects | Done |
-| 3 | Problem Solving Approach | Not started |
+| 3 | Problem Solving Approach | Done |
 | 4 | Problem Solving Patterns | Not started |
 
 ## Full-stack
@@ -17,14 +17,21 @@
 | Level | Project | Status |
 |---|---|---|
 | HTML/CSS Level 1 | Developer profile card | Done |
-| HTML/CSS Level 2 | Pricing page (flexbox, forms) | Not started |
+| HTML/CSS Level 2 | Pricing page (flexbox, forms) | Done |
+| HTML/CSS Level 3 | CSS grid project | Not started |
 
 ## Sessions
 
 ### 2026-12-08
 - **DSA:** finished Big O and Analyzing Performance of Arrays and Objects. Wrote brute-force solutions for Contains Duplicate, Two Sum and Product of Array Except Self. Handbook entries for both sections.
 - **Full-stack:** set up the repo and README. Built and pushed the profile card (two-column layout, photo, skills, stats).
-- **Next:** DSA section 3, Problem Solving Approach. Full-stack Level 2 project.
+
+### 2026-12-10
+- **DSA:** finished Problem Solving Approach (the five-step framework). Revised Big O and array/object costs. Handbook entry for the section.
+- **Full-stack:** built the pricing page: navbar, hero, three plan cards, newsletter form and footer. Flexbox layout, design tokens as CSS variables, mobile-first media queries, semantic HTML.
+- **Next:** DSA section 4, Problem Solving Patterns, starting with frequency counter. Full-stack Level 3 (CSS grid).
 
 ## Revisit
 - Optimized versions of the three Big O problems, after Problem Solving Patterns
+- First Unique Character, using the five-step framework, after Problem Solving Patterns
+- Handbook entry covering HTML/CSS Levels 1 and 2
