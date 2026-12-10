@@ -1,26 +1,35 @@
- /* ==========================================================
+/* ==========================================================
    1. RESET (5 lines max)
    ========================================================== */
-*, *::before, *::after { box-sizing: border-box; }
-body { margin: 0; }
-img, svg { display: block; max-width: 100%; }
-
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
 
 /* ==========================================================
    2. VARIABLES (design tokens, light theme)
    Rule: raw colours and pixel values appear ONLY in this block.
    ========================================================== */
 :root {
-  color-scheme: light dark;
+  color-scheme: light;
 
   /* colours */
-  --bg: #F6F8FB;
-  --surface: #FFFFFF;
-  --text: #0F172A;
-  --text-muted: #52607A;
-  --border: #DCE3EE;
-  --accent: #0F766E;
-  --accent-contrast: #FFFFFF;
+  --bg: #f6f8fb;
+  --surface: #ffffff;
+  --text: #0f172a;
+  --text-muted: #52607a;
+  --border: #dce3ee;
+  --accent: #0f766e;
+  --accent-contrast: #ffffff;
 
   /* fonts */
   --font-heading: "Space Grotesk", system-ui, sans-serif;
@@ -39,9 +48,8 @@ img, svg { display: block; max-width: 100%; }
   /* shape and layout */
   --radius-card: 12px;
   --radius-pill: 999px;
-  --max-width: 1100px;
+  --max-width: 1280px;
 }
-
 
 /* ==========================================================
    3. DARK THEME (same variable names, new values)
@@ -59,7 +67,6 @@ img, svg { display: block; max-width: 100%; }
   }
 } */
 
-
 /* ==========================================================
    4. BASE (plain elements, no classes)
    ========================================================== */
@@ -70,35 +77,92 @@ body {
   line-height: 1.6;
 }
 
-h1, h2, h3 {
+h1,
+h2,
+h3 {
   font-family: var(--font-heading);
   line-height: 1.2;
 }
 
-a { color: inherit; }
+a {
+  color: inherit;
+}
 
 :focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
 
-
 /* ==========================================================
    5. LAYOUT (reusable containers)
    ========================================================== */
 .container {
   width: 100%;
-  max-width: var(--max-width);
+
   margin-inline: auto;
   padding-inline: var(--space-4);
 }
-
 
 /* ==========================================================
    6. COMPONENTS (one block each, mobile styles first)
    ========================================================== */
 
 /* --- Navbar --- */
+.site-header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-3) var(--space-4);
+  padding-block: var(--space-4);
+}
+
+.nav-logo {
+  font-family: var(--font-heading);
+  font-size: 1.75rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.nav-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  order: 3;
+  width: 100%;
+}
+
+.nav-list a {
+  color: var(--text-muted);
+  text-decoration: none;
+}
+
+.nav-list a:hover {
+  color: var(--text);
+}
+
+.btn {
+  display: inline-block;
+  padding: var(--space-2) var(--space-5);
+  background: var(--accent);
+  color: var(--accent-contrast);
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: var(--radius-pill);
+  transition: opacity 150ms ease;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
 
 /* --- Hero --- */
 
@@ -108,14 +172,16 @@ a { color: inherit; }
 
 /* --- Footer --- */
 
-
 /* ==========================================================
    7. MEDIA QUERIES (mobile-first, min-width only)
    ========================================================== */
 @media (min-width: 768px) {
-
+  .nav-list {
+    order: 0;
+    width: auto;
+    gap: var(--space-6);
+  }
 }
 
 @media (min-width: 1100px) {
-
 }
