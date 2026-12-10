@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1090" viewBox="0 0 1560 1090" xmlns:c2pa="http://c2pa.org/manifest">
+<rect x="0" y="0" width="1560" height="1090" rx="0" fill="#EEF1F6"/>
+<defs><clipPath id="cd"><rect x="20" y="60" width="1100" height="900" rx="12"/></clipPath><clipPath id="cm"><rect x="1180" y="60" width="360" height="900" rx="12"/></clipPath></defs>
+<text x="20" y="40" font-size="16" fill="#0F172A" font-weight="600" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Desktop, 1440px wide (content max-width 1100px)</text>
+<text x="1180" y="40" font-size="16" fill="#0F172A" font-weight="600" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Mobile, 360px wide</text>
+<g clip-path="url(#cd)">
+<rect x="20" y="60" width="1100" height="900" rx="0" fill="#F6F8FB"/>
+<rect x="20" y="60" width="1100" height="72" rx="0" fill="#FFFFFF"/>
+<rect x="20" y="132" width="1100" height="1" rx="0" fill="#DCE3EE"/>
+<text x="52" y="104" font-size="22" fill="#0F172A" font-weight="700" text-anchor="start" font-family="Space Grotesk, Helvetica, Arial, sans-serif">Taskly</text>
+<text x="420" y="102" font-size="15" fill="#52607A" font-weight="500" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Features</text>
+<text x="520" y="102" font-size="15" fill="#0F172A" font-weight="500" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Pricing</text>
+<text x="620" y="102" font-size="15" fill="#52607A" font-weight="500" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Contact</text>
+<rect x="978" y="76" width="110" height="40" rx="20" fill="#0F766E"/>
+<text x="1033" y="101" font-size="14" fill="#FFFFFF" font-weight="600" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif">Sign up</text>
+<text x="570" y="210" font-size="44" fill="#0F172A" font-weight="700" text-anchor="middle" font-family="Space Grotesk, Helvetica, Arial, sans-serif">Simple pricing for teams</text>
+<text x="570" y="252" font-size="18" fill="#52607A" font-weight="400" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif">Pick a plan, change it any time. No hidden fees.</text>
+<rect x="52" y="322" width="329" height="392" rx="12" fill="#FFFFFF" stroke="#DCE3EE" stroke-width="1"/>
+<text x="84" y="378" font-size="20" fill="#0F172A" font-weight="600" text-anchor="start" font-family="Space Grotesk, Helvetica, Arial, sans-serif">Starter</text>
+<text x="84" y="434" font-size="44" fill="#0F172A" font-weight="700" text-anchor="start" font-family="Space Grotesk, Helvetica, Arial, sans-serif">$0</text>
+<text x="84" y="460" font-size="14" fill="#52607A" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">free forever</text>
+<rect x="84" y="482" width="265" height="1" rx="0" fill="#DCE3EE"/>
+<polyline points="84,514 88,518 95,509" fill="none" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="108" y="518" font-size="15" fill="#0F172A" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">1 user</text>
+<polyline points="84,546 88,550 95,541" fill="none" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="108" y="550" font-size="15" fill="#0F172A" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">3 projects</text>
+<polyline points="84,578 88,582 95,573" fill="none" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="108" y="582" font-size="15" fill="#0F172A" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Basic reports</text>
+<polyline points="84,610 88,614 95,605" fill="none" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="108" y="614" font-size="15" fill="#0F172A" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Community support</text>
+<rect x="84" y="638" width="265" height="44" rx="22" fill="none" stroke="#0F766E" stroke-width="1.5"/>
+<text x="216.5" y="666" font-size="15" fill="#0F766E" font-weight="600" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif">Get started</text>
+<rect x="405" y="322" width="329" height="392" rx="12" fill="#FFFFFF" stroke="#0F766E" stroke-width="2"/>
+<text x="437" y="378" font-size="20" fill="#0F172A" font-weight="600" text-anchor="start" font-family="Space Grotesk, Helvetica, Arial, sans-serif">Pro</text>
+<text x="437" y="434" font-size="44" fill="#0F172A" font-weight="700" text-anchor="start" font-family="Space Grotesk, Helvetica, Arial, sans-serif">$12</text>
+<text x="437" y="460" font-size="14" fill="#52607A" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">per user / month</text>
+<rect x="437" y="482" width="265" height="1" rx="0" fill="#DCE3EE"/>
+<polyline points="437,514 441,518 448,509" fill="none" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="461" y="518" font-size="15" fill="#0F172A" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Up to 10 users</text>
+<polyline points="437,546 441,550 448,541" fill="none" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="461" y="550" font-size="15" fill="#0F172A" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Unlimited projects</text>
+<polyline points="437,578 441,582 448,573" fill="none" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="461" y="582" font-size="15" fill="#0F172A" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Advanced reports</text>
+<polyline points="437,610 441,614 448,605" fill="none" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="461" y="614" font-size="15" fill="#0F172A" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Email support</text>
+<rect x="437" y="638" width="265" height="44" rx="22" fill="#0F766E"/>
+<text x="569.5" y="666" font-size="15" fill="#FFFFFF" font-weight="600" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif">Choose Pro</text>
+<rect x="758" y="322" width="329" height="392" rx="12" fill="#FFFFFF" stroke="#DCE3EE" stroke-width="1"/>
+<text x="790" y="378" font-size="20" fill="#0F172A" font-weight="600" text-anchor="start" font-family="Space Grotesk, Helvetica, Arial, sans-serif">Team</text>
+<text x="790" y="434" font-size="44" fill="#0F172A" font-weight="700" text-anchor="start" font-family="Space Grotesk, Helvetica, Arial, sans-serif">$29</text>
+<text x="790" y="460" font-size="14" fill="#52607A" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">per user / month</text>
+<rect x="790" y="482" width="265" height="1" rx="0" fill="#DCE3EE"/>
+<polyline points="790,514 794,518 801,509" fill="none" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="814" y="518" font-size="15" fill="#0F172A" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Unlimited users</text>
+<polyline points="790,546 794,550 801,541" fill="none" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="814" y="550" font-size="15" fill="#0F172A" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Everything in Pro</text>
+<polyline points="790,578 794,582 801,573" fill="none" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="814" y="582" font-size="15" fill="#0F172A" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Admin controls</text>
+<polyline points="790,610 794,614 801,605" fill="none" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="814" y="614" font-size="15" fill="#0F172A" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Priority support</text>
+<rect x="790" y="638" width="265" height="44" rx="22" fill="none" stroke="#0F766E" stroke-width="1.5"/>
+<text x="922.5" y="666" font-size="15" fill="#0F766E" font-weight="600" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif">Choose Team</text>
+<rect x="52" y="754" width="1036" height="100" rx="12" fill="#FFFFFF" stroke="#DCE3EE" stroke-width="1"/>
+<text x="84" y="800" font-size="20" fill="#0F172A" font-weight="600" text-anchor="start" font-family="Space Grotesk, Helvetica, Arial, sans-serif">Get product updates</text>
+<text x="84" y="826" font-size="14" fill="#52607A" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">One email a month. Unsubscribe any time.</text>
+<rect x="614" y="782" width="300" height="44" rx="8" fill="#FFFFFF" stroke="#DCE3EE" stroke-width="1"/>
+<text x="630" y="810" font-size="14" fill="#52607A" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">you@example.com</text>
+<rect x="926" y="782" width="130" height="44" rx="22" fill="#0F766E"/>
+<text x="991" y="810" font-size="14" fill="#FFFFFF" font-weight="600" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif">Subscribe</text>
+<rect x="20" y="890" width="1100" height="1" rx="0" fill="#DCE3EE"/>
+<text x="570" y="930" font-size="13" fill="#52607A" font-weight="400" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif">© 2026 · Taskly</text>
+</g>
+<rect x="20" y="60" width="1100" height="900" rx="12" fill="none" stroke="#DCE3EE" stroke-width="1"/>
+<g clip-path="url(#cm)">
+<rect x="1180" y="60" width="360" height="900" rx="0" fill="#F6F8FB"/>
+<rect x="1180" y="60" width="360" height="112" rx="0" fill="#FFFFFF"/>
+<rect x="1180" y="172" width="360" height="1" rx="0" fill="#DCE3EE"/>
+<text x="1196" y="100" font-size="20" fill="#0F172A" font-weight="700" text-anchor="start" font-family="Space Grotesk, Helvetica, Arial, sans-serif">Taskly</text>
+<rect x="1428" y="76" width="96" height="36" rx="18" fill="#0F766E"/>
+<text x="1476" y="99" font-size="14" fill="#FFFFFF" font-weight="600" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif">Sign up</text>
+<text x="1196" y="150" font-size="14" fill="#52607A" font-weight="500" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Features</text>
+<text x="1282" y="150" font-size="14" fill="#0F172A" font-weight="500" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Pricing</text>
+<text x="1368" y="150" font-size="14" fill="#52607A" font-weight="500" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Contact</text>
+<text x="1360" y="236" font-size="34" fill="#0F172A" font-weight="700" text-anchor="middle" font-family="Space Grotesk, Helvetica, Arial, sans-serif">Simple pricing</text>
+<text x="1360" y="276" font-size="34" fill="#0F172A" font-weight="700" text-anchor="middle" font-family="Space Grotesk, Helvetica, Arial, sans-serif">for teams</text>
+<text x="1360" y="312" font-size="15" fill="#52607A" font-weight="400" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif">Pick a plan, change it any time.</text>
+<rect x="1196" y="350" width="328" height="392" rx="12" fill="#FFFFFF" stroke="#DCE3EE" stroke-width="1"/>
+<text x="1228" y="406" font-size="20" fill="#0F172A" font-weight="600" text-anchor="start" font-family="Space Grotesk, Helvetica, Arial, sans-serif">Starter</text>
+<text x="1228" y="462" font-size="44" fill="#0F172A" font-weight="700" text-anchor="start" font-family="Space Grotesk, Helvetica, Arial, sans-serif">$0</text>
+<text x="1228" y="488" font-size="14" fill="#52607A" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">free forever</text>
+<rect x="1228" y="510" width="264" height="1" rx="0" fill="#DCE3EE"/>
+<polyline points="1228,542 1232,546 1239,537" fill="none" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1252" y="546" font-size="15" fill="#0F172A" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">1 user</text>
+<polyline points="1228,574 1232,578 1239,569" fill="none" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1252" y="578" font-size="15" fill="#0F172A" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">3 projects</text>
+<polyline points="1228,606 1232,610 1239,601" fill="none" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1252" y="610" font-size="15" fill="#0F172A" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Basic reports</text>
+<polyline points="1228,638 1232,642 1239,633" fill="none" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1252" y="642" font-size="15" fill="#0F172A" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Community support</text>
+<rect x="1228" y="666" width="264" height="44" rx="22" fill="none" stroke="#0F766E" stroke-width="1.5"/>
+<text x="1360.0" y="694" font-size="15" fill="#0F766E" font-weight="600" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif">Get started</text>
+<rect x="1196" y="766" width="328" height="392" rx="12" fill="#FFFFFF" stroke="#0F766E" stroke-width="2"/>
+<text x="1228" y="822" font-size="20" fill="#0F172A" font-weight="600" text-anchor="start" font-family="Space Grotesk, Helvetica, Arial, sans-serif">Pro</text>
+<text x="1228" y="878" font-size="44" fill="#0F172A" font-weight="700" text-anchor="start" font-family="Space Grotesk, Helvetica, Arial, sans-serif">$12</text>
+<text x="1228" y="904" font-size="14" fill="#52607A" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">per user / month</text>
+<rect x="1228" y="926" width="264" height="1" rx="0" fill="#DCE3EE"/>
+<polyline points="1228,958 1232,962 1239,953" fill="none" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1252" y="962" font-size="15" fill="#0F172A" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Up to 10 users</text>
+<polyline points="1228,990 1232,994 1239,985" fill="none" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1252" y="994" font-size="15" fill="#0F172A" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Unlimited projects</text>
+<polyline points="1228,1022 1232,1026 1239,1017" fill="none" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1252" y="1026" font-size="15" fill="#0F172A" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Advanced reports</text>
+<polyline points="1228,1054 1232,1058 1239,1049" fill="none" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1252" y="1058" font-size="15" fill="#0F172A" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Email support</text>
+<rect x="1228" y="1082" width="264" height="44" rx="22" fill="#0F766E"/>
+<text x="1360.0" y="1110" font-size="15" fill="#FFFFFF" font-weight="600" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif">Choose Pro</text>
+</g>
+<rect x="1180" y="60" width="360" height="900" rx="12" fill="none" stroke="#DCE3EE" stroke-width="1"/>
+<g stroke="#D6336C" stroke-width="1"><line x1="52" y1="980" x2="1088" y2="980"/><line x1="52" y1="974" x2="52" y2="986"/><line x1="1088" y1="974" x2="1088" y2="986"/></g>
+<text x="570" y="1000" font-size="12" fill="#D6336C" font-weight="400" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif">card padding 32 · gap between cards 24 · cards stretch to equal height · buttons pinned to the bottom</text>
+<text x="1360" y="982" font-size="12" fill="#D6336C" font-weight="400" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif">nav wraps · cards stack · 16px side padding</text>
+<text x="1360" y="1000" font-size="12" fill="#D6336C" font-weight="400" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif">(Pro and Team cards continue below, then the form and footer)</text>
+<rect x="20" y="1030" width="28" height="28" rx="6" fill="#F6F8FB" stroke="#9AA3B2" stroke-width="1"/>
+<text x="58" y="1049" font-size="12" fill="#0F172A" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">--bg  #F6F8FB</text>
+<rect x="225" y="1030" width="28" height="28" rx="6" fill="#FFFFFF" stroke="#9AA3B2" stroke-width="1"/>
+<text x="263" y="1049" font-size="12" fill="#0F172A" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">--surface  #FFFFFF</text>
+<rect x="430" y="1030" width="28" height="28" rx="6" fill="#0F172A" stroke="#9AA3B2" stroke-width="1"/>
+<text x="468" y="1049" font-size="12" fill="#0F172A" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">--text  #0F172A</text>
+<rect x="635" y="1030" width="28" height="28" rx="6" fill="#52607A" stroke="#9AA3B2" stroke-width="1"/>
+<text x="673" y="1049" font-size="12" fill="#0F172A" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">--text-muted  #52607A</text>
+<rect x="840" y="1030" width="28" height="28" rx="6" fill="#DCE3EE" stroke="#9AA3B2" stroke-width="1"/>
+<text x="878" y="1049" font-size="12" fill="#0F172A" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">--border  #DCE3EE</text>
+<rect x="1045" y="1030" width="28" height="28" rx="6" fill="#0F766E" stroke="#9AA3B2" stroke-width="1"/>
+<text x="1083" y="1049" font-size="12" fill="#0F172A" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">--accent  #0F766E</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpiOTU0ODRiYy1hYzc1LTQ3OGMtOGVkOC0yNjNiNWFjNDA5NzYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaHDPaAnMAG6aNKeBlh98DGQAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo2MzY2MjY3Zi0zOGVmLTQ2OWItYjMwOC01MWVkNzgxNTcyMDhscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoqWgXqlRJsV+0WAiG5J0RkwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggmoVtwE42qcFni8g5AeO9sIzjQO3ay8FIVxuWEto+GTCkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaF68XW4jy5W96oX7bcbQrhsAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIJjhUPxsDZPN8eS+inBWwGJdIbnNJEbAma6r3eHlBn2BZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GUdzZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmI5NTQ4NGJjLWFjNzUtNDc4Yy04ZWQ4LTI2M2I1YWM0MDk3Ni9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmZmMTViMmI4LTAyNGYtNDFhMi1hYmQzLTFhMjBiNTA5ZjkyNXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCahW3ATjapwWeLyDkB472wjONA7drLwUhXG5YS2j4ZMKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggUkUmgliVKBv+cupuGYD5nhJY204OWXzi4K6F8t+lPW6iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggqvqmjxEzG5gMRndB8Yg9vSRcbNk55XXk4cL35zgcO810Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQLxkYfB8bs/RwAMWXMPsbpRSBh9okXuJmj1OdbenxXs0Cl6vCrlIpoUVRRJXxKQ/sPGg3K/J9MCwpU7ZaqMxX44=</c2pa:manifest></metadata></svg>
