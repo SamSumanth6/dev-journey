@@ -10,7 +10,7 @@
 | 1 | Big O Notation | Done |
 | 2 | Analyzing Performance of Arrays and Objects | Done |
 | 3 | Problem Solving Approach | Done |
-| 4 | Problem Solving Patterns | Not started |
+| 4 | Problem Solving Patterns | Done |
 
 ## Full-stack
 
@@ -27,11 +27,13 @@
 - **Full-stack:** set up the repo and README. Built and pushed the profile card (two-column layout, photo, skills, stats).
 
 ### 2026-12-10
-- **DSA:** finished Problem Solving Approach (the five-step framework). Revised Big O and array/object costs. Handbook entry for the section.
+- **DSA:** finished Problem Solving Approach (the five-step framework). Handbook entry for the section.
 - **Full-stack:** built the pricing page: navbar, hero, three plan cards, newsletter form and footer. Flexbox layout, design tokens as CSS variables, mobile-first media queries, semantic HTML.
-- **Next:** DSA section 4, Problem Solving Patterns, starting with frequency counter. Full-stack Level 3 (CSS grid).
+
+### 2026-12-11
+- **DSA:** finished Problem Solving Patterns (frequency counter, multiple pointers, sliding window, divide and conquer). Optimized Contains Duplicate, Two Sum and Product of Array Except Self, and solved First Unique Character with the five-step framework. Handbook entry for the section.
+- **Next:** DSA: next Colt section. Full-stack: Level 3 (CSS grid).
 
 ## Revisit
-- Optimized versions of the three Big O problems, after Problem Solving Patterns
-- First Unique Character, using the five-step framework, after Problem Solving Patterns
+- Re-attempt the four pattern problems from memory, without looking at the solutions
 - Handbook entry covering HTML/CSS Levels 1 and 2
