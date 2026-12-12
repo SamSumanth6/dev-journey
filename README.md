@@ -16,8 +16,8 @@ Hi, I'm Sumanth, a developer based in Bengaluru with 2 years of experience, rebu
 ## Repo structure
 | Folder | What's inside |
 |---|---|
-| `html-css/` | Layout and design projects |
-| `javascript/` | JS build projects |
+| `fullstack/html-css/` | Layout and design projects |
+| `fullstack/javascript/` | JS build projects |
 | `dsa/` | Data structures and algorithms solutions |
 | `handbook/dsa/` | Revision notes for each DSA topic |
 | `handbook/fullstack/` | Revision notes for each full-stack project |
