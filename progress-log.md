@@ -10,13 +10,15 @@
 | 1 | Big O Notation | Done |
 | 2 | Analyzing Performance of Arrays and Objects | Done |
 | 3 | Problem Solving Approach | Done |
-| 4 | Problem Solving Patterns | Done |
+| 4 | Problem Solving Patterns (course §5) | Done |
+| 5 | Pattern Challenges (course §6) | Not started |
+| 6 | Recursion (course §7 and §8) | Not started |
 
 ## DSA revision
 
 | # | Topic | Status |
 |---|---|---|
-| 1 | Problem Solving Patterns | In progress |
+| 1 | Problem Solving Patterns | Done |
 | 2 | Full recap of all problems so far | Planned for 2026-12-14 |
 
 ## Full-stack
@@ -35,7 +37,7 @@
 
 ### 2026-12-10
 - **DSA:** finished Problem Solving Approach (the five-step framework). Handbook entry for the section.
-- **Full-stack:** built the pricing page: navbar, hero, three plan cards, newsletter form and footer. Flexbox layout, design tokens as CSS variables, mobile-first media queries, semantic HTML.
+- **Full-stack:** built the pricing page: navbar, hero, three plan cards, newsletter form and footer.
 
 ### 2026-12-11
 - **DSA:** finished Problem Solving Patterns (frequency counter, multiple pointers, sliding window, divide and conquer). Optimized Contains Duplicate, Two Sum and Product of Array Except Self, and solved First Unique Character with the five-step framework. Handbook entry for the section.
@@ -45,8 +47,8 @@
 
 ### 2026-12-13
 - **DSA revision 01:** rewrote Contains Duplicate, First Unique Character and Two Sum from memory, and solved Same Frequency with a frequency counter. Reviewed Are There Duplicates, Is Subsequence, Average Pair, Max Subarray Sum and Min Subarray Length.
-- **Next (2026-12-14):** full recap of every problem so far, from memory.
+- **Full-stack:** finished and audited the pricing page. Rebuilt it mobile-first (stacked cards and form that become rows at 768px, `margin-top: auto` for pinned card buttons, design tokens as variables). Lighthouse Accessibility 100, W3C validator clean, contrast checked against WCAG AA, tested at 360, 768 and 1440px. Level 2 closed.
 
 ## Revisit
-- Re-attempt every problem so far from memory (recap set, 2026-12-14)
-- Handbook entry covering HTML/CSS Levels 1 and 2
+- Full recap of every problem so far, from memory (2026-12-14)
+- Handbook entry covering HTML/CSS Levels 1 to 3
