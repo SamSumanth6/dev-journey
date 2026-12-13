@@ -30,86 +30,89 @@
         <h1 id="hero-title">Simple pricing for teams</h1>
         <p>Pick a plan, change it any time. No hidden fees.</p>
       </section>
+
+      <section
+        id="pricing"
+        class="pricing container"
+        aria-labelledby="pricing-title"
+      >
+        <h2 id="pricing-title" class="visually-hidden">Pricing plans</h2>
+
+        <div class="cards">
+          <article class="card">
+            <h3 class="card-name">Starter</h3>
+            <p class="card-price">
+              <span class="card-amount">$0</span> Free forever
+            </p>
+            <hr class="card-divider" />
+            <ul class="card-features">
+              <li>1 user</li>
+              <li>3 projects</li>
+              <li>Basic reports</li>
+              <li>Community support</li>
+            </ul>
+            <a href="#signup" class="btn btn-outline">Get started</a>
+          </article>
+
+          <article class="card card-featured">
+            <h3 class="card-name">Pro</h3>
+            <p class="card-price">
+              <span class="card-amount">$12</span> per user / month
+            </p>
+            <hr class="card-divider" />
+            <ul class="card-features">
+              <li>Up to 10 users</li>
+              <li>Unlimited projects</li>
+              <li>Advanced reports</li>
+              <li>Email support</li>
+            </ul>
+            <a href="#signup" class="btn">Choose Pro</a>
+          </article>
+
+          <article class="card">
+            <h3 class="card-name">Team</h3>
+            <p class="card-price">
+              <span class="card-amount">$29</span> per user / month
+            </p>
+            <hr class="card-divider" />
+            <ul class="card-features">
+              <li>Unlimited users</li>
+              <li>Everything in Pro</li>
+              <li>Admin controls</li>
+              <li>Priority support</li>
+            </ul>
+            <a href="#signup" class="btn btn-outline">Choose Team</a>
+          </article>
+        </div>
+      </section>
+
+      <section
+        id="contact"
+        class="newsletter-section container"
+        aria-labelledby="updates-title"
+      >
+        <div class="newsletter">
+          <div class="newsletter-text">
+            <h2 id="updates-title">Get product updates</h2>
+            <p>One email a month. Unsubscribe any time.</p>
+          </div>
+
+          <form class="newsletter-form">
+            <label for="email" class="visually-hidden">Email address</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="you@example.com"
+              required
+            />
+            <button type="submit" class="btn">Subscribe</button>
+          </form>
+        </div>
+      </section>
     </main>
-    <section
-      id="pricing"
-      class="pricing container"
-      aria-labelledby="pricing-title"
-    >
-      <h2 id="pricing-title" class="visually-hidden">Pricing plans</h2>
-
-      <div class="cards">
-        <article class="card">
-          <h3 class="card-name">Starter</h3>
-          <p class="card-price">
-            <span class="card-amount">$0</span> Free froever
-          </p>
-          <hr />
-          <ul class="card-features">
-            <li>1 user</li>
-            <li>3 projects</li>
-            <li>basic reports</li>
-            <li>Community support</li>
-          </ul>
-          <a href="#signup" class="btn btn-outline">Get started</a>
-        </article>
-
-        <article class="card">
-          <h3 class="card-name">Pro</h3>
-          <p class="card-price">
-            <span class="card-amount">$12</span> per user / month
-          </p>
-          <hr />
-          <ul class="card-features">
-            <li>Up to 10 users</li>
-            <li>Unlimited projects</li>
-            <li>Advanced reports</li>
-            <li>Email support</li>
-          </ul>
-          <a href="#signup" class="btn btn-outline">Choose Pro</a>
-        </article>
-
-        <article class="card">
-          <h3 class="card-name">Team</h3>
-          <p class="card-price">
-            <span class="card-amount">$29</span> per user / month
-          </p>
-          <hr />
-          <ul class="card-features">
-            <li>Unlimited users</li>
-            <li>Everything in Pro</li>
-            <li>Admin controls</li>
-            <li>Priority support</li>
-          </ul>
-          <a href="#signup" class="btn btn-outline">Choose team</a>
-        </article>
-      </div>
-    </section>
-    
-<section class="newsletter" aria-labelledby="updates-title">
-
-  <div class="newsletter-text">
-    <h2 id="updates-title">Get product updates</h2>
-    <p>One email a month. Unsubscribe any time.</p>
-  </div>
-
-  <form class="newsletter-form">
-    <input
-      type="email"
-      placeholder="you@example.com"
-      aria-label="Email address"
-      required
-    />
-
-    <button type="submit" class="btn">
-      Subscribe
-    </button>
-  </form>
-
-</section>
 
     <footer class="footer">
-      <hr class="footer-hr" />
       <p>&copy; 2026 &middot; Taskly</p>
     </footer>
   </body>

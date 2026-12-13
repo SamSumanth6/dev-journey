@@ -48,22 +48,27 @@ svg {
   /* shape and layout */
   --radius-card: 12px;
   --radius-pill: 999px;
+  --radius-input: 8px;
+  --border-thin: 1px;
+  --border-thick: 2px;
   --max-width: 1280px;
+  --input-height: 44px;
 }
 
 /* ==========================================================
    3. DARK THEME (same variable names, new values)
    Must come AFTER the light :root block.
+   Enabled in Level 4. Until then it stays commented out.
    ========================================================== */
 /* @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #0B1220;
-    --surface: #131B2E;
-    --text: #E6EAF2;
-    --text-muted: #98A4BD;
-    --border: #25314A;
-    --accent: #2DD4BF;
-    --accent-contrast: #04201D;
+    --bg: #0b1220;
+    --surface: #131b2e;
+    --text: #e6eaf2;
+    --text-muted: #98a4bd;
+    --border: #25314a;
+    --accent: #2dd4bf;
+    --accent-contrast: #04201d;
   }
 } */
 
@@ -89,28 +94,72 @@ a {
 }
 
 :focus-visible {
-  outline: 2px solid var(--accent);
-  outline-offset: 2px;
+  outline: var(--border-thick) solid var(--accent);
+  outline-offset: var(--space-1);
 }
 
 /* ==========================================================
-   5. LAYOUT (reusable containers)
+   5. LAYOUT (reusable containers and helpers)
    ========================================================== */
 .container {
   width: 100%;
-
+  max-width: var(--max-width);
   margin-inline: auto;
   padding-inline: var(--space-4);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
 /* ==========================================================
    6. COMPONENTS (one block each, mobile styles first)
    ========================================================== */
 
+/* --- Buttons --- */
+.btn {
+  display: inline-block;
+  padding: var(--space-2) var(--space-5);
+  background: var(--accent);
+  color: var(--accent-contrast);
+  font: inherit;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  border: var(--border-thick) solid var(--accent);
+  border-radius: var(--radius-pill);
+  cursor: pointer;
+  transition: opacity 150ms ease;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+/* must stay below .btn: same specificity, so the later rule wins */
+.btn-outline {
+  background: transparent;
+  color: var(--accent);
+  transition:
+    background-color 150ms ease,
+    color 150ms ease;
+}
+
+.btn-outline:hover {
+  background: var(--accent);
+  color: var(--accent-contrast);
+  opacity: 1;
+}
+
 /* --- Navbar --- */
 .site-header {
   background: var(--surface);
-  border-bottom: 1px solid var(--border);
+  border-bottom: var(--border-thin) solid var(--border);
 }
 
 .navbar {
@@ -143,201 +192,161 @@ a {
 .nav-list a {
   color: var(--text-muted);
   text-decoration: none;
+  transition: color 150ms ease;
 }
 
 .nav-list a:hover {
   color: var(--text);
 }
 
-.btn {
-  display: inline-block;
-  padding: var(--space-2) var(--space-5);
-  background: var(--accent);
-  color: var(--accent-contrast);
-  font-weight: 600;
-  text-decoration: none;
-  border-radius: var(--radius-pill);
-  transition: opacity 150ms ease;
-}
-
-.btn:hover {
-  opacity: 0.9;
-}
-
 /* --- Hero --- */
-
 .hero-section {
   text-align: center;
-  padding: var(--space-1) 0;
+  padding-block: var(--space-7);
 }
 
 .hero-section h1 {
-  font-size: var(--space-7);
-  margin: var(--space-4);
+  font-size: clamp(2rem, 5vw, 2.75rem);
+  margin: 0 0 var(--space-3);
 }
 
 .hero-section p {
+  max-width: 60ch;
+  margin: 0 auto;
   color: var(--text-muted);
-  margin: 0;
+  font-size: 1.125rem;
 }
 
 /* --- Pricing cards --- */
-.visually-hidden {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  clip-path: inset(50%);
-  white-space: nowrap;
+.pricing {
+  padding-bottom: var(--space-6);
 }
 
 .cards {
   display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-6);
-  padding: 0px var(--space-8);
-  justify-content: center;
+  flex-direction: column;
+  gap: var(--space-5);
 }
 
 .card {
-  flex: 0 1 400px;
   display: flex;
   flex-direction: column;
-  background: var(--accent-contrast);
-  border: 1px solid var(--border);
-  border-radius: var(--space-3);
+  background: var(--surface);
+  border: var(--border-thin) solid var(--border);
+  border-radius: var(--radius-card);
   padding: var(--space-5);
 }
 
+.card-featured {
+  border: var(--border-thick) solid var(--accent);
+}
+
 .card-name {
-  font-family: var(--font-heading);
-  margin-bottom: 0;
+  margin: 0 0 var(--space-1);
+  font-size: 1.25rem;
 }
 
 .card-price {
   margin: 0;
   color: var(--text-muted);
 }
+
 .card-amount {
   display: block;
-  font-size: var(--space-7);
-  margin: 0;
+  font-family: var(--font-heading);
+  font-size: 2.75rem;
   font-weight: 700;
+  line-height: 1.2;
   color: var(--text);
 }
 
-hr {
-  border-top: 1px var(--text-muted);
-  width: 100%;
+.card-divider {
+  border: 0;
+  border-top: var(--border-thin) solid var(--border);
+  margin: var(--space-5) 0;
 }
 
 .card-features {
-  list-style: none; /* Removes default bullets */
-  padding-left: 0; /* Removes default left indentation */
+  list-style: none;
+  margin: 0 0 var(--space-6);
+  padding: 0;
+  display: grid;
+  gap: var(--space-3);
 }
 
 .card-features li {
   position: relative;
-  padding-left: 24px; /* Creates space for the tick mark */
-  margin-bottom: 8px; /* Optional spacing between items */
+  padding-left: var(--space-5);
 }
 
 .card-features li::before {
-  content: "✓"; /* Unicode checkmark */
+  content: "✓";
   position: absolute;
   left: 0;
   color: var(--accent);
-  font-weight: bold;
+  font-weight: 700;
 }
 
-.btn-outline {
-  background-color: var(--accent-contrast);
-  color: var(--accent);
-  border: 2px solid var(--accent);
-  text-align: center;
+/* margin-top: auto takes all the free space above the button,
+   so every button sits at the bottom of its card */
+.card .btn {
+  margin-top: auto;
 }
-
-.card:nth-child(2) {
-  border: 2px solid var(--accent);
-}
-
-.card:nth-child(2) .btn-outline {
-  background-color: var(--accent);
-  color: var(--accent-contrast);
-}
-
-/* --- Newsletter form --- */
 
 /* --- Newsletter --- */
-
 .newsletter {
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-
+  flex-direction: column;
+  gap: var(--space-5);
   background: var(--surface);
-  border: 1px solid var(--border);
+  border: var(--border-thin) solid var(--border);
   border-radius: var(--radius-card);
-
-  width: calc(100% - 32px);
-  min-height: 100px;
-
-  margin: var(--space-5) auto;
-  padding: var(--space-5) var(--space-6);
+  padding: var(--space-5);
+  margin-bottom: var(--space-6);
 }
 
 .newsletter-text h2 {
-  font-size: 1.25rem;
   margin: 0 0 var(--space-2);
+  font-size: 1.25rem;
 }
 
 .newsletter-text p {
+  margin: 0;
   font-size: 0.875rem;
   color: var(--text-muted);
-  margin: 0;
 }
 
 .newsletter-form {
   display: flex;
-  align-items: center;
+  flex-direction: column;
   gap: var(--space-3);
 }
 
 .newsletter-form input {
-  width: 300px;
-  height: 44px;
-  padding: 0 var(--space-4);
-
-  border: 1px solid var(--border);
-  border-radius: 8px;
-
+  width: 100%;
+  min-height: var(--input-height);
+  padding-inline: var(--space-4);
+  background: var(--surface);
+  color: var(--text);
+  border: var(--border-thin) solid var(--border);
+  border-radius: var(--radius-input);
   font: inherit;
 }
-
-.newsletter-form button {
-  width: 130px;
-  height: 44px;
-  padding: 0;
-
-  border: none;
-  cursor: pointer;
-  font: inherit;
-}
-
 
 /* --- Footer --- */
-.footer-hr {
-  border: none;
-  border-top: 2px solid var(--border);
-  width: 100%;
-  margin: 20px auto;
+.footer {
+  border-top: var(--border-thin) solid var(--border);
+  margin-top: var(--space-7);
 }
 
 .footer p {
+  margin: 0;
+  padding: var(--space-5) var(--space-4);
   text-align: center;
-  padding: var(--space-4);
+  font-size: 0.875rem;
   color: var(--text-muted);
 }
+
 /* ==========================================================
    7. MEDIA QUERIES (mobile-first, min-width only)
    ========================================================== */
@@ -368,10 +377,14 @@ hr {
   }
 
   .newsletter-form {
+    flex: 1;
     flex-direction: row;
+    max-width: 28rem;
   }
 
   .newsletter-form input {
-    width: 18rem;
+    flex: 1;
+    min-width: 0;
+    width: auto;
   }
 }
