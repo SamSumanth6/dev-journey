@@ -10,9 +10,9 @@
 | 1 | Big O Notation | Done |
 | 2 | Analyzing Performance of Arrays and Objects | Done |
 | 3 | Problem Solving Approach | Done |
-| 4 | Problem Solving Patterns (course §5) | Done |
-| 5 | Pattern Challenges (course §6) | Not started |
-| 6 | Recursion (course §7 and §8) | Not started |
+| 4 | Problem Solving Patterns | Done |
+| 5 | Pattern Challenges  | Not started |
+| 6 | Recursion  | Not started |
 
 ## DSA revision
 
