@@ -12,6 +12,13 @@
 | 3 | Problem Solving Approach | Done |
 | 4 | Problem Solving Patterns | Done |
 
+## DSA revision
+
+| # | Topic | Status |
+|---|---|---|
+| 1 | Problem Solving Patterns | In progress |
+| 2 | Full recap of all problems so far | Planned for 2026-12-14 |
+
 ## Full-stack
 
 | Level | Project | Status |
@@ -32,8 +39,14 @@
 
 ### 2026-12-11
 - **DSA:** finished Problem Solving Patterns (frequency counter, multiple pointers, sliding window, divide and conquer). Optimized Contains Duplicate, Two Sum and Product of Array Except Self, and solved First Unique Character with the five-step framework. Handbook entry for the section.
-- **Next:** DSA: next Colt section. Full-stack: Level 3 (CSS grid).
+
+### 2026-12-12
+- **DSA:** collected the course problems for each pattern (same, validAnagram, sumZero, countUniqueValues, maxSubarraySum, search) with solutions, as a revision reference. Set up the practice problem set.
+
+### 2026-12-13
+- **DSA revision 01:** rewrote Contains Duplicate, First Unique Character and Two Sum from memory, and solved Same Frequency with a frequency counter. Reviewed Are There Duplicates, Is Subsequence, Average Pair, Max Subarray Sum and Min Subarray Length.
+- **Next (2026-12-14):** full recap of every problem so far, from memory.
 
 ## Revisit
-- Re-attempt the four pattern problems from memory, without looking at the solutions
+- Re-attempt every problem so far from memory (recap set, 2026-12-14)
 - Handbook entry covering HTML/CSS Levels 1 and 2
