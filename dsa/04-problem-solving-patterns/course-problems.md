@@ -26,7 +26,7 @@ same([1,2,1], [4,4,1])  // false (must be same frequency)
 ```
 
 <details>
-<summary>Solution (slides)</summary>
+<summary>Solution</summary>
 
 ```javascript
 // Naive solution: O(n²)
@@ -90,7 +90,7 @@ validAnagram('texttwisttime', 'timetwisttext') // true
 ```
 
 <details>
-<summary>Solution (mine; the slides give no solution)</summary>
+<summary>Solution</summary>
 
 ```javascript
 // O(n) time, O(k) space (k = distinct characters)
@@ -126,7 +126,7 @@ sumZero([1,2,3])            // undefined
 ```
 
 <details>
-<summary>Solution (slides)</summary>
+<summary>Solution</summary>
 
 ```javascript
 // Naive solution: O(n²) time, O(1) space
@@ -174,7 +174,7 @@ countUniqueValues([-2,-1,-1,0,1])                 // 4
 ```
 
 <details>
-<summary>Solution (mine; the slides give no solution)</summary>
+<summary>Solution</summary>
 
 ```javascript
 // O(n) time, O(1) space
@@ -214,7 +214,7 @@ maxSubarraySum([],4)              // null
 ```
 
 <details>
-<summary>Solution (slides)</summary>
+<summary>Solution</summary>
 
 ```javascript
 // Naive solution: labelled O(n²) on the slide
@@ -273,7 +273,7 @@ search([1,2,3,4,5,6],11) // -1
 ```
 
 <details>
-<summary>Solution (slides)</summary>
+<summary>Solution</summary>
 
 ```javascript
 // Naive solution: linear search, O(n)
