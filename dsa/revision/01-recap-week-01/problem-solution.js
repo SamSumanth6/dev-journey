@@ -14,7 +14,7 @@
 // 1. containsDuplicate
 // Return true if any value appears at least twice.
 //
-// Pattern: nested loops (naive), then frequency counter
+// Pattern: nested loops (brute force), then frequency counter
 // Plan (improved):
 //   1. make an empty object of values seen so far
 //   2. for each number: if it is already there, return true
@@ -22,8 +22,8 @@
 //   4. return false at the end
 // ------------------------------------------------------------
 
-// Naive: Time O(n²), Space O(1)
-function containsDuplicateNaive(nums) {
+// Brute force: Time O(n²), Space O(1)
+function containsDuplicateBruteForce(nums) {
   for (let i = 0; i < nums.length; i++) {
     for (let j = i + 1; j < nums.length; j++) {
       if (nums[j] === nums[i]) {
@@ -50,27 +50,28 @@ console.log(containsDuplicate([1, 2, 3, 1])); // expected: true
 console.log(containsDuplicate([1, 2, 3, 4])); // expected: false
 console.log(containsDuplicate([7])); // expected: false
 console.log(containsDuplicate([5, 3])); // expected: false
-console.log(containsDuplicateNaive([1, 2, 3, 1])); // expected: true
-console.log(containsDuplicateNaive([5, 3])); // expected: false
+console.log(containsDuplicateBruteForce([1, 2, 3, 1])); // expected: true
+console.log(containsDuplicateBruteForce([5, 3])); // expected: false
 
 /*
 EXPLANATION (containsDuplicate)
-Both versions are correct.
-What to fix in your comments: the improved version's SPACE is O(n), not O(1).
-The `seen` object can grow to hold every number, so memory grows with the
-input. Whenever you build an object or array whose size depends on the
-input, space is at least O(n). That is the trade for the speed-up:
-  naive:    O(n²) time, O(1) space
-  improved: O(n) time,  O(n) space
-The naive version was spelled "Navive"; it's "Naive". Spelling matters in a
-file you'll search later.
+Brute force: compare every pair. The inner loop starts at i + 1 so an element
+is never compared with itself and each pair is checked once. O(n²) time, and
+no extra memory, so O(1) space.
+
+Improved: the `seen` object answers "have I met this?" in O(1), so one pass is
+O(n). The object can grow to hold every number, so the SPACE is O(n), not O(1).
+Whenever you build an object or array whose size depends on the input, space
+is at least O(n). That is the trade for the speed-up:
+  brute force: O(n²) time, O(1) space
+  improved:    O(n) time,  O(n) space
 */
 
 // ------------------------------------------------------------
 // 2. twoSum
 // Return the indices of the two numbers that add up to target.
 //
-// Pattern: nested loops (naive), then frequency counter storing the index
+// Pattern: nested loops (brute force), then frequency counter storing the index
 // Plan (improved):
 //   1. object mapping value -> index
 //   2. for each number, needed = target - number
@@ -78,8 +79,8 @@ file you'll search later.
 //   4. otherwise store the current number with its index
 // ------------------------------------------------------------
 
-// Naive: Time O(n²), Space O(1)
-function twoSumNaive(nums, target) {
+// Brute force: Time O(n²), Space O(1)
+function twoSumBruteForce(nums, target) {
   for (let i = 0; i < nums.length; i++) {
     for (let j = i + 1; j < nums.length; j++) {
       if (target === nums[i] + nums[j]) {
@@ -107,31 +108,38 @@ console.log(twoSum([2, 7, 11, 15], 9)); // expected: [0, 1]
 console.log(twoSum([3, 2, 4], 6)); // expected: [1, 2]
 console.log(twoSum([3, 3], 6)); // expected: [0, 1]
 console.log(twoSum([1, 4, 7, 3, 9, 10, 3], 6)); // expected: [3, 6]
-console.log(twoSumNaive([2, 7, 11, 15], 9)); // expected: [0, 1]
+console.log(twoSumBruteForce([2, 7, 11, 15], 9)); // expected: [0, 1]
 
 /*
 EXPLANATION (twoSum)
-Both versions are correct, and your extra test [1, 4, 7, 3, 9, 10, 3] is a
-good one: it has a duplicate value (3 twice) at different positions.
-Small changes: "Navie" is "Naive", and `result` is better named `needed`,
-because it is the number you are looking for, not the answer.
-`needed in seen` and not `if (seen[needed])`: an index can be 0, and 0 is
-falsy, so the second form would miss a match at index 0.
-We check BEFORE storing so a number cannot pair with itself.
+Brute force: try every pair. j starts at i + 1, so the same element is never
+used twice and no pair is checked in both orders.
+
+Improved: for each number the partner it needs is target - number. If that
+partner went past earlier, we are done. The object answers "did I see it, and
+where?" in O(1), so no second loop is needed.
+
+Details that matter:
+ - `needed in seen`, not `if (seen[needed])`: an index can be 0, and 0 is
+   falsy, so the second form would miss a match at index 0.
+ - Check BEFORE storing, so a number cannot pair with itself.
+ - [3, 3] with target 6 works: the first 3 is stored, the second 3 finds it.
+ - [1, 4, 7, 3, 9, 10, 3] is a good extra test: a duplicate value (3) at
+   different positions.
 */
 
 // ------------------------------------------------------------
 // 3. productExceptSelf
 // result[i] = product of everything except nums[i]. No division.
 //
-// Pattern: nested loops (naive), then prefix and suffix passes
+// Pattern: nested loops (brute force), then prefix and suffix passes
 // Plan (improved):
 //   1. pass left to right: result[i] = product of everything LEFT of i
 //   2. pass right to left: multiply result[i] by the product RIGHT of i
 // ------------------------------------------------------------
 
-// Naive: Time O(n²), Space O(1) extra (result is the output)
-function productExceptSelfNaive(nums) {
+// Brute force: Time O(n²), Space O(1) extra (result is the output)
+function productExceptSelfBruteForce(nums) {
   const result = [];
   for (let i = 0; i < nums.length; i++) {
     let product = 1;
@@ -167,26 +175,25 @@ console.log(productExceptSelf([1, 2, 3, 4])); // expected: [24, 12, 8, 6]
 console.log(productExceptSelf([2, 2, 3])); // expected: [6, 6, 4]
 console.log(productExceptSelf([3])); // expected: [1]
 console.log(productExceptSelf([0, 0])); // expected: [0, 0]
-console.log(productExceptSelfNaive([1, 2, 3, 4])); // expected: [24, 12, 8, 6]
+console.log(productExceptSelfBruteForce([1, 2, 3, 4])); // expected: [24, 12, 8, 6]
 
 /*
 EXPLANATION (productExceptSelf)
-Naive: your logic is right. The space is O(1) EXTRA, not O(n): by convention
-the returned array is the output and isn't counted. If you do count it, say
-"O(n) including the output".
-Improved: for [1, 2, 3, 4]:
+Brute force: for each index, multiply everything else. `i !== j` skips the
+POSITION, not the value, so duplicates are fine.
+
+Improved, for [1, 2, 3, 4]:
   index:            0   1   2   3
   product of left:  1   1   2   6
   product of right: 24  12  4   1
   multiply:         24  12  8   6   <- answer
 Pass 1 leaves each slot holding "everything to my left". Pass 2 walks
 backwards keeping a running "everything to my right" and multiplies it in.
+Two separate loops add up, so O(n) time.
 left and right start at 1 because 1 is the neutral value for multiplication.
-Your improved version had no complexity comment: it is Time O(n) (two
-separate loops add), Space O(1) extra.
-NOTE: this block is formatted exactly like the solution I gave you earlier
-(2-space indent, `const`, same names), unlike the rest of your file. Rewrite
-it once from memory, in your own words, on Sunday's revision.
+
+Space: the result array is the OUTPUT, so by convention it is not counted and
+the extra space is O(1). If you do count it, say "O(n) including the output".
 */
 
 // ============================================================
@@ -226,18 +233,17 @@ console.log(reverseCopyUnshift([])); // expected: []
 
 /*
 EXPLANATION (reverseCopy)
-Both of your versions were correct, but the file had three problems:
- 1. Two functions were both named reverseCopy. The second silently replaced
-    the first, so the unshift version was never tested. Give each its own name.
- 2. The lines `time - O(n**2)` and `space - O(n)` had no `//` in front, so
-    JavaScript tried to run them as code and crashed with
-    "ReferenceError: time is not defined". Everything after that line
-    (Part 2's tests and all of Part 3) never ran. Same for `Time - O(1)` and
-    `Space - O(1)` in Part 3. Rule: every comment starts with //.
- 3. Why they differ: unshift adds at the START, so every item already in the
-    array must move up one place (re-indexing, O(n)). Doing that n times is
-    O(n²). push adds at the END and nothing else moves (O(1)), so n pushes
-    are O(n). Both use O(n) space for the new array.
+Why A is O(n²) and B is O(n): unshift adds at the START, so every item already
+in the array must move up one place (re-indexing, O(n)). Doing that n times is
+O(n²). push adds at the END and nothing else moves (O(1)), so n pushes are
+O(n). Both build a new array, so both use O(n) space.
+
+Two rules this problem teaches about the file itself:
+ 1. Give every function its own name. Two functions with the same name
+    silently replace each other, so only the second one would ever run.
+ 2. Every comment starts with //. A bare line like `time - O(n**2)` is run as
+    code and crashes with "ReferenceError: time is not defined", and nothing
+    after it executes.
 */
 
 // ============================================================
@@ -264,14 +270,14 @@ console.log(addTwo("hello", 5)); // expected: NaN
 
 /*
 EXPLANATION (addTwo)
-Your function is correct, and using Number() was a real decision: without it,
-"2" + "3" gives "23" because + joins strings.
+Using Number() is a decision: without it, "2" + "3" gives "23" because + joins
+strings.
 Two things to know about that decision:
  - Number("") and Number(null) are both 0, so addTwo("", 5) returns 5 and
    hides a bad input.
  - "hello" gives NaN, a number that means "not a number", which can spread
    through later code unnoticed.
-It's fine as long as you state the choice. In an interview, say: "I convert
+It's fine as long as the choice is stated. In an interview, say: "I convert
 with Number(). If I wanted strictness I'd throw an error for invalid input."
 */
 
@@ -300,10 +306,10 @@ console.log(charCount("aaaa")); // expected: { a: 4 }
 
 /*
 EXPLANATION (charCount)
-Correct. `(freq[ch] || 0) + 1` means: use the current count, or 0 if the
-character hasn't been seen yet, then add 1.
-It was missing its complexity comment. Open questions for the "look back"
-step: should "A" and "a" count as the same character? Should spaces count?
+`(freq[ch] || 0) + 1` means: use the current count, or 0 if the character
+hasn't been seen yet, then add 1.
+Questions for the "look back" step: should "A" and "a" count as the same
+character? Should spaces count? Here: no and yes. State the rule you chose.
 */
 
 // ------------------------------------------------------------
@@ -341,9 +347,9 @@ console.log(firstUniqueChar("z1")); // expected: "z"
 
 /*
 EXPLANATION (firstUniqueChar)
-Correct, and this time the second loop runs over the string, not the object.
-That is the fix from the last revision: objects don't keep keys in the order
-you added them (integer-like keys come first), so for "z1" an object loop
-would return "1". Your "z1" test is exactly the right one to keep.
+The second loop runs over the STRING, not over the object. Objects don't keep
+keys in the order you added them (integer-like keys come first), so for "z1" a
+loop over the object would return "1" instead of "z". The "z1" test is the one
+that catches this.
 Two loops one after the other add up: n + n = O(n).
 */
