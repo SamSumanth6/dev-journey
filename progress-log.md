@@ -11,15 +11,14 @@
 | 2 | Analyzing Performance of Arrays and Objects | Done |
 | 3 | Problem Solving Approach | Done |
 | 4 | Problem Solving Patterns | Done |
-| 5 | Pattern Challenges  | Not started |
-| 6 | Recursion  | Not started |
+| 5 | Pattern Challenges | Not started |
+| 6 | Recursion | Not started |
 
 ## DSA revision
 
 | # | Topic | Status |
 |---|---|---|
-| 1 | Problem Solving Patterns | Done |
-| 2 | Full recap of all problems so far | Planned for 2026-12-14 |
+| 1 | Week 01 recap: all problems so far | In progress |
 
 ## Full-stack
 
@@ -46,9 +45,13 @@
 - **DSA:** collected the course problems for each pattern (same, validAnagram, sumZero, countUniqueValues, maxSubarraySum, search) with solutions, as a revision reference. Set up the practice problem set.
 
 ### 2026-12-13
-- **DSA revision 01:** rewrote Contains Duplicate, First Unique Character and Two Sum from memory, and solved Same Frequency with a frequency counter. Reviewed Are There Duplicates, Is Subsequence, Average Pair, Max Subarray Sum and Min Subarray Length.
+- **DSA revision:** rewrote Contains Duplicate, First Unique Character and Two Sum from memory, and solved Same Frequency with a frequency counter. Reviewed Are There Duplicates, Is Subsequence, Average Pair, Max Subarray Sum and Min Subarray Length.
 - **Full-stack:** finished and audited the pricing page. Rebuilt it mobile-first (stacked cards and form that become rows at 768px, `margin-top: auto` for pinned card buttons, design tokens as variables). Lighthouse Accessibility 100, W3C validator clean, contrast checked against WCAG AA, tested at 360, 768 and 1440px. Level 2 closed.
 
+### 2026-12-14
+- **DSA, week 01 recap:** wrote brute-force and improved versions, with complexity notes and tests, for Contains Duplicate, Two Sum, Product of Array Except Self, reverse copy, add two numbers, character count and First Unique Character. Reviewed the patterns problems (frequency counter, multiple pointers, sliding window, divide and conquer). Answered the six pattern-spotting questions.
+
 ## Revisit
-- Full recap of every problem so far, from memory (2026-12-14)
+- Memory check: Valid Anagram, Sum Zero and Max Subarray Sum, written with every solution file closed
+- Product of Array Except Self, rewritten from memory
 - Handbook entry covering HTML/CSS Levels 1 to 3
