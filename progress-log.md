@@ -18,7 +18,7 @@
 
 | # | Topic | Status |
 |---|---|---|
-| 1 | Week 01 recap: all problems so far | DOne |
+| 1 | Week 01 recap: all problems so far | Done |
 
 ## Full-stack
 
