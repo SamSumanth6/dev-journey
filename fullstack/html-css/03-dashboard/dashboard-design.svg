@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="910" viewBox="0 0 1500 910" xmlns:c2pa="http://c2pa.org/manifest">
+<rect x="0" y="0" width="1500" height="910" rx="0" fill="#E9ECF2"/>
+<defs><clipPath id="cd"><rect x="20" y="60" width="1040" height="680" rx="12"/></clipPath><clipPath id="cm"><rect x="1120" y="60" width="360" height="680" rx="12"/></clipPath></defs>
+<text x="20" y="40" font-size="16" fill="#111827" font-weight="600" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Desktop, 1024px and wider (two-level grid)</text>
+<text x="1120" y="40" font-size="16" fill="#111827" font-weight="600" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Mobile, 360px (one column)</text>
+<g clip-path="url(#cd)">
+<rect x="20" y="60" width="1040" height="680" rx="0" fill="#F3F4F8"/>
+<rect x="20" y="60" width="190" height="680" rx="0" fill="#FFFFFF"/>
+<rect x="210" y="60" width="1" height="680" rx="0" fill="#E1E4EC"/>
+<text x="44" y="104" font-size="22" fill="#111827" font-weight="700" text-anchor="start" font-family="Manrope, Helvetica, Arial, sans-serif">Pulse</text>
+<rect x="32" y="128" width="166" height="36" rx="8" fill="#EEF2FF"/>
+<text x="48" y="150" font-size="14" fill="#4338CA" font-weight="600" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Overview</text>
+<text x="48" y="194" font-size="14" fill="#5B6475" font-weight="500" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Projects</text>
+<text x="48" y="238" font-size="14" fill="#5B6475" font-weight="500" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Tasks</text>
+<text x="48" y="282" font-size="14" fill="#5B6475" font-weight="500" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Team</text>
+<text x="48" y="326" font-size="14" fill="#5B6475" font-weight="500" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Settings</text>
+<text x="36" y="724" font-size="11" fill="#D6336C" font-weight="600" font-family="Inter, Helvetica, Arial, sans-serif">area: sidebar</text>
+<text x="234" y="112" font-size="26" fill="#111827" font-weight="700" text-anchor="start" font-family="Manrope, Helvetica, Arial, sans-serif">Overview</text>
+<rect x="736" y="88" width="240" height="40" rx="8" fill="#FFFFFF" stroke="#E1E4EC" stroke-width="1"/>
+<text x="750" y="113" font-size="13" fill="#5B6475" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Search projects</text>
+<circle cx="1016" cy="108" r="20" fill="#4338CA"/>
+<text x="1016" y="113" font-size="13" fill="#FFFFFF" font-weight="600" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif">SV</text>
+<text x="234" y="140" font-size="11" fill="#D6336C" font-weight="600" font-family="Inter, Helvetica, Arial, sans-serif">area: header</text>
+<rect x="234" y="156" width="188" height="92" rx="12" fill="#FFFFFF" stroke="#E1E4EC" stroke-width="1"/>
+<text x="250" y="182" font-size="12" fill="#5B6475" font-weight="500" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Active projects</text>
+<text x="250" y="214" font-size="26" fill="#111827" font-weight="700" text-anchor="start" font-family="Manrope, Helvetica, Arial, sans-serif">12</text>
+<text x="250" y="236" font-size="11" fill="#5B6475" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">+2 this week</text>
+<rect x="438" y="156" width="188" height="92" rx="12" fill="#FFFFFF" stroke="#E1E4EC" stroke-width="1"/>
+<text x="454" y="182" font-size="12" fill="#5B6475" font-weight="500" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Open tasks</text>
+<text x="454" y="214" font-size="26" fill="#111827" font-weight="700" text-anchor="start" font-family="Manrope, Helvetica, Arial, sans-serif">48</text>
+<text x="454" y="236" font-size="11" fill="#5B6475" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">-5 since Monday</text>
+<rect x="642" y="156" width="188" height="92" rx="12" fill="#FFFFFF" stroke="#E1E4EC" stroke-width="1"/>
+<text x="658" y="182" font-size="12" fill="#5B6475" font-weight="500" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Team members</text>
+<text x="658" y="214" font-size="26" fill="#111827" font-weight="700" text-anchor="start" font-family="Manrope, Helvetica, Arial, sans-serif">9</text>
+<text x="658" y="236" font-size="11" fill="#5B6475" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">2 on leave</text>
+<rect x="846" y="156" width="188" height="92" rx="12" fill="#FFFFFF" stroke="#E1E4EC" stroke-width="1"/>
+<text x="862" y="182" font-size="12" fill="#5B6475" font-weight="500" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">On-time rate</text>
+<text x="862" y="214" font-size="26" fill="#111827" font-weight="700" text-anchor="start" font-family="Manrope, Helvetica, Arial, sans-serif">94%</text>
+<text x="862" y="236" font-size="11" fill="#5B6475" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">+3% this month</text>
+<text x="234" y="264" font-size="11" fill="#D6336C" font-weight="600" font-family="Inter, Helvetica, Arial, sans-serif">area: stats  ·  repeat(auto-fit, minmax(...))</text>
+<rect x="234" y="284" width="524" height="220" rx="12" fill="#FFFFFF" stroke="#E1E4EC" stroke-width="1"/>
+<text x="254" y="314" font-size="15" fill="#111827" font-weight="600" text-anchor="start" font-family="Manrope, Helvetica, Arial, sans-serif">Weekly progress</text>
+<rect x="262" y="410" width="40" height="60" rx="6" fill="#C7CCF5"/>
+<text x="282" y="488" font-size="11" fill="#5B6475" font-weight="400" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif">Mon</text>
+<rect x="330" y="380" width="40" height="90" rx="6" fill="#C7CCF5"/>
+<text x="350" y="488" font-size="11" fill="#5B6475" font-weight="400" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif">Tue</text>
+<rect x="398" y="400" width="40" height="70" rx="6" fill="#C7CCF5"/>
+<text x="418" y="488" font-size="11" fill="#5B6475" font-weight="400" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif">Wed</text>
+<rect x="466" y="350" width="40" height="120" rx="6" fill="#4338CA"/>
+<text x="486" y="488" font-size="11" fill="#5B6475" font-weight="400" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif">Thu</text>
+<rect x="534" y="370" width="40" height="100" rx="6" fill="#C7CCF5"/>
+<text x="554" y="488" font-size="11" fill="#5B6475" font-weight="400" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif">Fri</text>
+<rect x="602" y="420" width="40" height="50" rx="6" fill="#C7CCF5"/>
+<text x="622" y="488" font-size="11" fill="#5B6475" font-weight="400" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif">Sat</text>
+<rect x="670" y="390" width="40" height="80" rx="6" fill="#C7CCF5"/>
+<text x="690" y="488" font-size="11" fill="#5B6475" font-weight="400" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif">Sun</text>
+<text x="628" y="314" font-size="11" fill="#D6336C" font-weight="600" font-family="Inter, Helvetica, Arial, sans-serif">area: chart</text>
+<rect x="774" y="284" width="262" height="448" rx="12" fill="#FFFFFF" stroke="#E1E4EC" stroke-width="1"/>
+<text x="794" y="314" font-size="15" fill="#111827" font-weight="600" text-anchor="start" font-family="Manrope, Helvetica, Arial, sans-serif">Recent activity</text>
+<circle cx="804" cy="352" r="12" fill="#EEF2FF"/>
+<text x="826" y="350" font-size="12" fill="#111827" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Asha closed</text>
+<text x="826" y="367" font-size="11" fill="#5B6475" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Landing page · 2h ago</text>
+<circle cx="804" cy="422" r="12" fill="#EEF2FF"/>
+<text x="826" y="420" font-size="12" fill="#111827" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Ravi commented on</text>
+<text x="826" y="437" font-size="11" fill="#5B6475" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">API docs · 4h ago</text>
+<circle cx="804" cy="492" r="12" fill="#EEF2FF"/>
+<text x="826" y="490" font-size="12" fill="#111827" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Mei opened</text>
+<text x="826" y="507" font-size="11" fill="#5B6475" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Checkout bug · Yesterday</text>
+<circle cx="804" cy="562" r="12" fill="#EEF2FF"/>
+<text x="826" y="560" font-size="12" fill="#111827" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Dev updated</text>
+<text x="826" y="577" font-size="11" fill="#5B6475" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Roadmap Q1 · Yesterday</text>
+<circle cx="804" cy="632" r="12" fill="#EEF2FF"/>
+<text x="826" y="630" font-size="12" fill="#111827" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Asha joined</text>
+<text x="826" y="647" font-size="11" fill="#5B6475" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Design review · 2 days ago</text>
+<text x="926" y="314" font-size="11" fill="#D6336C" font-weight="600" font-family="Inter, Helvetica, Arial, sans-serif">area: activity</text>
+<rect x="234" y="520" width="524" height="212" rx="12" fill="#FFFFFF" stroke="#E1E4EC" stroke-width="1"/>
+<text x="254" y="550" font-size="15" fill="#111827" font-weight="600" text-anchor="start" font-family="Manrope, Helvetica, Arial, sans-serif">Upcoming tasks</text>
+<text x="254" y="580" font-size="11" fill="#5B6475" font-weight="600" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Task</text>
+<text x="444" y="580" font-size="11" fill="#5B6475" font-weight="600" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Owner</text>
+<text x="554" y="580" font-size="11" fill="#5B6475" font-weight="600" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Status</text>
+<text x="664" y="580" font-size="11" fill="#5B6475" font-weight="600" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Due</text>
+<rect x="250" y="588" width="492" height="1" rx="0" fill="#E1E4EC"/>
+<text x="254" y="614" font-size="12" fill="#111827" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Finish landing page</text>
+<text x="444" y="614" font-size="12" fill="#5B6475" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Asha</text>
+<rect x="554" y="601" width="43.6" height="19" rx="10" fill="#DCFCE7"/>
+<text x="575.8" y="615" font-size="11" fill="#166534" font-weight="600" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif">Done</text>
+<text x="664" y="614" font-size="12" fill="#5B6475" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Dec 16</text>
+<text x="254" y="648" font-size="12" fill="#111827" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Review API docs</text>
+<text x="444" y="648" font-size="12" fill="#5B6475" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Ravi</text>
+<rect x="554" y="635" width="75.6" height="19" rx="10" fill="#FEF3C7"/>
+<text x="591.8" y="649" font-size="11" fill="#92400E" font-weight="600" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif">In review</text>
+<text x="664" y="648" font-size="12" fill="#5B6475" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Dec 17</text>
+<text x="254" y="682" font-size="12" fill="#111827" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Fix checkout bug</text>
+<text x="444" y="682" font-size="12" fill="#5B6475" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Mei</text>
+<rect x="554" y="669" width="62.800000000000004" height="19" rx="10" fill="#FEE2E2"/>
+<text x="585.4" y="683" font-size="11" fill="#991B1B" font-weight="600" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif">Blocked</text>
+<text x="664" y="682" font-size="12" fill="#5B6475" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Dec 18</text>
+<text x="254" y="716" font-size="12" fill="#111827" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Plan Q1 roadmap</text>
+<text x="444" y="716" font-size="12" fill="#5B6475" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Dev</text>
+<rect x="554" y="703" width="75.6" height="19" rx="10" fill="#FEF3C7"/>
+<text x="591.8" y="717" font-size="11" fill="#92400E" font-weight="600" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif">In review</text>
+<text x="664" y="716" font-size="12" fill="#5B6475" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Dec 20</text>
+<text x="658" y="550" font-size="11" fill="#D6336C" font-weight="600" font-family="Inter, Helvetica, Arial, sans-serif">area: tasks</text>
+</g>
+<rect x="20" y="60" width="1040" height="680" rx="12" fill="none" stroke="#C9CFDB" stroke-width="1"/>
+<g clip-path="url(#cm)">
+<rect x="1120" y="60" width="360" height="680" rx="0" fill="#F3F4F8"/>
+<rect x="1120" y="60" width="360" height="100" rx="0" fill="#FFFFFF"/>
+<rect x="1120" y="160" width="360" height="1" rx="0" fill="#E1E4EC"/>
+<text x="1136" y="96" font-size="20" fill="#111827" font-weight="700" text-anchor="start" font-family="Manrope, Helvetica, Arial, sans-serif">Pulse</text>
+<circle cx="1446" cy="90" r="18" fill="#4338CA"/>
+<text x="1446" y="95" font-size="12" fill="#FFFFFF" font-weight="600" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif">SV</text>
+<rect x="1128" y="118" width="76" height="28" rx="14" fill="#EEF2FF"/>
+<text x="1166" y="137" font-size="12" fill="#4338CA" font-weight="600" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif">Overview</text>
+<text x="1248" y="137" font-size="12" fill="#5B6475" font-weight="500" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif">Projects</text>
+<text x="1330" y="137" font-size="12" fill="#5B6475" font-weight="500" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif">Tasks</text>
+<text x="1412" y="137" font-size="12" fill="#5B6475" font-weight="500" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif">Team</text>
+<text x="1136" y="208" font-size="24" fill="#111827" font-weight="700" text-anchor="start" font-family="Manrope, Helvetica, Arial, sans-serif">Overview</text>
+<rect x="1136" y="224" width="328" height="40" rx="8" fill="#FFFFFF" stroke="#E1E4EC" stroke-width="1"/>
+<text x="1150" y="249" font-size="13" fill="#5B6475" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Search projects</text>
+<rect x="1136" y="284" width="158" height="88" rx="12" fill="#FFFFFF" stroke="#E1E4EC" stroke-width="1"/>
+<text x="1150" y="308" font-size="11" fill="#5B6475" font-weight="500" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Active projects</text>
+<text x="1150" y="338" font-size="24" fill="#111827" font-weight="700" text-anchor="start" font-family="Manrope, Helvetica, Arial, sans-serif">12</text>
+<text x="1150" y="358" font-size="10" fill="#5B6475" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">+2 this week</text>
+<rect x="1306" y="284" width="158" height="88" rx="12" fill="#FFFFFF" stroke="#E1E4EC" stroke-width="1"/>
+<text x="1320" y="308" font-size="11" fill="#5B6475" font-weight="500" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Open tasks</text>
+<text x="1320" y="338" font-size="24" fill="#111827" font-weight="700" text-anchor="start" font-family="Manrope, Helvetica, Arial, sans-serif">48</text>
+<text x="1320" y="358" font-size="10" fill="#5B6475" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">-5 since Monday</text>
+<rect x="1136" y="384" width="158" height="88" rx="12" fill="#FFFFFF" stroke="#E1E4EC" stroke-width="1"/>
+<text x="1150" y="408" font-size="11" fill="#5B6475" font-weight="500" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Team members</text>
+<text x="1150" y="438" font-size="24" fill="#111827" font-weight="700" text-anchor="start" font-family="Manrope, Helvetica, Arial, sans-serif">9</text>
+<text x="1150" y="458" font-size="10" fill="#5B6475" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">2 on leave</text>
+<rect x="1306" y="384" width="158" height="88" rx="12" fill="#FFFFFF" stroke="#E1E4EC" stroke-width="1"/>
+<text x="1320" y="408" font-size="11" fill="#5B6475" font-weight="500" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">On-time rate</text>
+<text x="1320" y="438" font-size="24" fill="#111827" font-weight="700" text-anchor="start" font-family="Manrope, Helvetica, Arial, sans-serif">94%</text>
+<text x="1320" y="458" font-size="10" fill="#5B6475" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">+3% this month</text>
+<rect x="1136" y="496" width="328" height="220" rx="12" fill="#FFFFFF" stroke="#E1E4EC" stroke-width="1"/>
+<text x="1154" y="526" font-size="15" fill="#111827" font-weight="600" text-anchor="start" font-family="Manrope, Helvetica, Arial, sans-serif">Weekly progress</text>
+<rect x="1154" y="622" width="26" height="60" rx="5" fill="#C7CCF5"/>
+<text x="1167" y="700" font-size="10" fill="#5B6475" font-weight="400" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif">M</text>
+<rect x="1196" y="592" width="26" height="90" rx="5" fill="#C7CCF5"/>
+<text x="1209" y="700" font-size="10" fill="#5B6475" font-weight="400" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif">T</text>
+<rect x="1238" y="612" width="26" height="70" rx="5" fill="#C7CCF5"/>
+<text x="1251" y="700" font-size="10" fill="#5B6475" font-weight="400" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif">W</text>
+<rect x="1280" y="562" width="26" height="120" rx="5" fill="#4338CA"/>
+<text x="1293" y="700" font-size="10" fill="#5B6475" font-weight="400" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif">T</text>
+<rect x="1322" y="582" width="26" height="100" rx="5" fill="#C7CCF5"/>
+<text x="1335" y="700" font-size="10" fill="#5B6475" font-weight="400" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif">F</text>
+<rect x="1364" y="632" width="26" height="50" rx="5" fill="#C7CCF5"/>
+<text x="1377" y="700" font-size="10" fill="#5B6475" font-weight="400" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif">S</text>
+<rect x="1406" y="602" width="26" height="80" rx="5" fill="#C7CCF5"/>
+<text x="1419" y="700" font-size="10" fill="#5B6475" font-weight="400" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif">S</text>
+</g>
+<rect x="1120" y="60" width="360" height="680" rx="12" fill="none" stroke="#C9CFDB" stroke-width="1"/>
+<g stroke="#D6336C" stroke-width="1"><line x1="20" y1="765" x2="210" y2="765"/><line x1="20" y1="759" x2="20" y2="771"/><line x1="210" y1="759" x2="210" y2="771"/></g>
+<text x="232" y="769" font-size="12" fill="#D6336C" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">sidebar: fixed column  ·  main: 1fr  ·  inside main: columns 2fr 1fr</text>
+<text x="20" y="795" font-size="12" fill="#D6336C" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Outer grid (page shell): sidebar | main.   Inner grid (main): header, stats, then chart and tasks beside activity.</text>
+<text x="1120" y="765" font-size="12" fill="#D6336C" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Mobile: top nav · header · stats in 2 columns (auto-fit)</text>
+<text x="1120" y="785" font-size="12" fill="#D6336C" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">then chart · activity · tasks (the table scrolls</text>
+<text x="1120" y="803" font-size="12" fill="#D6336C" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">sideways inside its own box)</text>
+<text x="1120" y="825" font-size="12" fill="#D6336C" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">Tablet (768px): stats 4 across, activity below tasks</text>
+<rect x="20" y="832" width="26" height="26" rx="6" fill="#F3F4F8" stroke="#9AA3B2" stroke-width="1"/>
+<text x="54" y="850" font-size="11" fill="#111827" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">--bg #F3F4F8</text>
+<rect x="310" y="832" width="26" height="26" rx="6" fill="#FFFFFF" stroke="#9AA3B2" stroke-width="1"/>
+<text x="344" y="850" font-size="11" fill="#111827" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">--surface #FFFFFF</text>
+<rect x="600" y="832" width="26" height="26" rx="6" fill="#111827" stroke="#9AA3B2" stroke-width="1"/>
+<text x="634" y="850" font-size="11" fill="#111827" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">--text #111827</text>
+<rect x="890" y="832" width="26" height="26" rx="6" fill="#5B6475" stroke="#9AA3B2" stroke-width="1"/>
+<text x="924" y="850" font-size="11" fill="#111827" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">--text-muted #5B6475</text>
+<rect x="1180" y="832" width="26" height="26" rx="6" fill="#E1E4EC" stroke="#9AA3B2" stroke-width="1"/>
+<text x="1214" y="850" font-size="11" fill="#111827" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">--border #E1E4EC</text>
+<rect x="20" y="868" width="26" height="26" rx="6" fill="#4338CA" stroke="#9AA3B2" stroke-width="1"/>
+<text x="54" y="886" font-size="11" fill="#111827" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">--accent #4338CA</text>
+<rect x="310" y="868" width="26" height="26" rx="6" fill="#EEF2FF" stroke="#9AA3B2" stroke-width="1"/>
+<text x="344" y="886" font-size="11" fill="#111827" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">--accent-tint #EEF2FF</text>
+<rect x="600" y="868" width="26" height="26" rx="6" fill="#166534" stroke="#9AA3B2" stroke-width="1"/>
+<text x="634" y="886" font-size="11" fill="#111827" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">--success #166534</text>
+<rect x="890" y="868" width="26" height="26" rx="6" fill="#92400E" stroke="#9AA3B2" stroke-width="1"/>
+<text x="924" y="886" font-size="11" fill="#111827" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">--warning #92400E</text>
+<rect x="1180" y="868" width="26" height="26" rx="6" fill="#991B1B" stroke="#9AA3B2" stroke-width="1"/>
+<text x="1214" y="886" font-size="11" fill="#111827" font-weight="400" text-anchor="start" font-family="Inter, Helvetica, Arial, sans-serif">--danger #991B1B</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpkMGUzNzhiNy1hNDdkLTRjMmQtYWYzNi02ZGZjN2ExYzgwYjAAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaBdmIWT1tCjw24eipW+FmqEAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo2ZWZmZmE1Mi01MWJhLTQ2NmUtYTFiMC1kNGY2NTg1NTllYWJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoYqjYwqY0tjKTvV9KaaypFgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggG3TBjDHKkU2K85eVbnZGBC9HLpAx35psNjmAhFrQL7ikZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaB1yciGcSzS0oausFq6BRqoAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYICUiauEzvfq5LyVJCv51BHE8pw6+q5bRsOw9pFKoQWMGZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GVzGZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmQwZTM3OGI3LWE0N2QtNGMyZC1hZjM2LTZkZmM3YTFjODBiMC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmYwMjkxNTVlLTRkMDItNDI0Ny1iYjJlLTkwNDc1YTVjYTU0MXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAbdMGMMcqRTYrzl5VudkYEL0cukDHfmmw2OYCEWtAvuKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggtMgNt6+S9HZnVZ2NiwW+rY9ono2CkTpuCaKpWIJdFzKiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggMG6vLRiBABvEQ9PAB29ZpgHZJqkRyotIkE7/1eFTZJh0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQJ9RdKWiYZW3GfhRXRbG048ANzhGPa35CTep7lulGFB3rKj2UdYiPpyN620tIsMrLpJxA78+ui9eY0Jq6YOQ5rs=</c2pa:manifest></metadata></svg>
