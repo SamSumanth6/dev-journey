@@ -18,7 +18,7 @@
 
 | # | Topic | Status |
 |---|---|---|
-| 1 | Week 01 recap: all problems so far | In progress |
+| 1 | Week 01 recap: all problems so far | DOne |
 
 ## Full-stack
 
@@ -26,7 +26,7 @@
 |---|---|---|
 | HTML/CSS Level 1 | Developer profile card | Done |
 | HTML/CSS Level 2 | Pricing page (flexbox, forms) | Done |
-| HTML/CSS Level 3 | CSS grid project | Not started |
+| HTML/CSS Level 3 | CSS grid project | started |
 
 ## Sessions
 
