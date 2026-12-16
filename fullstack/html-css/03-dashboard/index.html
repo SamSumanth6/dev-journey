@@ -14,7 +14,192 @@
   </head>
   <body>
     <div class="app">
-      
+      <!-- Sidebar: the site header (logo + main navigation).
+           On a phone this becomes the top bar. -->
+      <header class="site-header">
+        <a href="./" class="logo">Pulse</a>
+        <nav class="main-nav" aria-label="Main">
+          <ul class="nav-list">
+            <li><a href="#overview" aria-current="page">Overview</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#tasks">Tasks</a></li>
+            <li><a href="#team">Team</a></li>
+            <li><a href="#settings">Settings</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <main class="main" id="overview">
+        <!-- Page header: title, search and the signed-in user -->
+        <header class="page-header">
+          <h1>Overview</h1>
+          <form class="search" role="search">
+            <label for="search" class="visually-hidden">Search projects</label>
+            <input
+              type="search"
+              id="search"
+              name="search"
+              placeholder="Search projects"
+            />
+          </form>
+          <span class="avatar" role="img" aria-label="Signed in as Sumanth V"
+            >SV</span
+          >
+        </header>
+
+        <!-- Stats: a label and a value are a term and its description,
+             so a description list (dl), not headings. -->
+        <section class="stats-section" aria-labelledby="stats-title">
+          <h2 id="stats-title" class="visually-hidden">Key numbers</h2>
+          <dl class="stats">
+            <div class="stat">
+              <dt class="stat-label">Active projects</dt>
+              <dd class="stat-value">12</dd>
+              <dd class="stat-note">+2 this week</dd>
+            </div>
+            <div class="stat">
+              <dt class="stat-label">Open tasks</dt>
+              <dd class="stat-value">48</dd>
+              <dd class="stat-note">-5 since Monday</dd>
+            </div>
+            <div class="stat">
+              <dt class="stat-label">Team members</dt>
+              <dd class="stat-value">9</dd>
+              <dd class="stat-note">2 on leave</dd>
+            </div>
+            <div class="stat">
+              <dt class="stat-label">On-time rate</dt>
+              <dd class="stat-value">94%</dd>
+              <dd class="stat-note">+3% this month</dd>
+            </div>
+          </dl>
+        </section>
+
+        <!-- Chart: each bar is decorative (aria-hidden). The real numbers are
+             in visually hidden text, so a screen reader hears
+             "Monday: 6 tasks completed". --value is the bar height as a
+             percentage of the tallest bar (data, not styling). -->
+        <section class="chart-section" aria-labelledby="chart-title">
+          <h2 id="chart-title">Weekly progress</h2>
+          <ul class="chart">
+            <li class="chart-item">
+              <span class="chart-bar" style="--value: 50" aria-hidden="true"></span>
+              <span class="chart-day" aria-hidden="true">Mon</span>
+              <span class="visually-hidden">Monday: 6 tasks completed</span>
+            </li>
+            <li class="chart-item">
+              <span class="chart-bar" style="--value: 75" aria-hidden="true"></span>
+              <span class="chart-day" aria-hidden="true">Tue</span>
+              <span class="visually-hidden">Tuesday: 9 tasks completed</span>
+            </li>
+            <li class="chart-item">
+              <span class="chart-bar" style="--value: 58" aria-hidden="true"></span>
+              <span class="chart-day" aria-hidden="true">Wed</span>
+              <span class="visually-hidden">Wednesday: 7 tasks completed</span>
+            </li>
+            <li class="chart-item">
+              <span class="chart-bar chart-bar-peak" style="--value: 100" aria-hidden="true"></span>
+              <span class="chart-day" aria-hidden="true">Thu</span>
+              <span class="visually-hidden">Thursday: 12 tasks completed</span>
+            </li>
+            <li class="chart-item">
+              <span class="chart-bar" style="--value: 83" aria-hidden="true"></span>
+              <span class="chart-day" aria-hidden="true">Fri</span>
+              <span class="visually-hidden">Friday: 10 tasks completed</span>
+            </li>
+            <li class="chart-item">
+              <span class="chart-bar" style="--value: 42" aria-hidden="true"></span>
+              <span class="chart-day" aria-hidden="true">Sat</span>
+              <span class="visually-hidden">Saturday: 5 tasks completed</span>
+            </li>
+            <li class="chart-item">
+              <span class="chart-bar" style="--value: 67" aria-hidden="true"></span>
+              <span class="chart-day" aria-hidden="true">Sun</span>
+              <span class="visually-hidden">Sunday: 8 tasks completed</span>
+            </li>
+          </ul>
+        </section>
+
+        <!-- Tasks: a real table. The wrapper is focusable so keyboard users
+             can scroll it sideways on a phone. -->
+        <section class="tasks-section" id="tasks" aria-labelledby="tasks-title">
+          <h2 id="tasks-title">Upcoming tasks</h2>
+          <div
+            class="table-wrap"
+            role="region"
+            aria-labelledby="tasks-title"
+            tabindex="0"
+          >
+            <table class="tasks-table">
+              <caption class="visually-hidden">
+                Upcoming tasks with owner, status and due date
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">Task</th>
+                  <th scope="col">Owner</th>
+                  <th scope="col">Status</th>
+                  <th scope="col">Due</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Finish landing page</th>
+                  <td>Asha</td>
+                  <td><span class="badge badge-success">Done</span></td>
+                  <td><time datetime="2026-12-16">Dec 16</time></td>
+                </tr>
+                <tr>
+                  <th scope="row">Review API docs</th>
+                  <td>Ravi</td>
+                  <td><span class="badge badge-warning">In review</span></td>
+                  <td><time datetime="2026-12-17">Dec 17</time></td>
+                </tr>
+                <tr>
+                  <th scope="row">Fix checkout bug</th>
+                  <td>Mei</td>
+                  <td><span class="badge badge-danger">Blocked</span></td>
+                  <td><time datetime="2026-12-18">Dec 18</time></td>
+                </tr>
+                <tr>
+                  <th scope="row">Plan Q1 roadmap</th>
+                  <td>Dev</td>
+                  <td><span class="badge badge-warning">In review</span></td>
+                  <td><time datetime="2026-12-20">Dec 20</time></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- Activity: supporting content next to the main content, so an
+             aside, with a list of events inside. -->
+        <aside class="activity" aria-labelledby="activity-title">
+          <h2 id="activity-title">Recent activity</h2>
+          <ul class="activity-list">
+            <li>
+              <p>Asha closed <strong>Landing page</strong></p>
+              <time datetime="2026-12-15T09:00">2h ago</time>
+            </li>
+            <li>
+              <p>Ravi commented on <strong>API docs</strong></p>
+              <time datetime="2026-12-15T07:00">4h ago</time>
+            </li>
+            <li>
+              <p>Mei opened <strong>Checkout bug</strong></p>
+              <time datetime="2026-12-14">Yesterday</time>
+            </li>
+            <li>
+              <p>Dev updated <strong>Roadmap Q1</strong></p>
+              <time datetime="2026-12-14">Yesterday</time>
+            </li>
+            <li>
+              <p>Asha joined <strong>Design review</strong></p>
+              <time datetime="2026-12-13">2 days ago</time>
+            </li>
+          </ul>
+        </aside>
+      </main>
     </div>
   </body>
 </html>
