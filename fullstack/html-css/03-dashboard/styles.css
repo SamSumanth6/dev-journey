@@ -1,28 +1,39 @@
+
 /* ==========================================================
-   1. RESET (5 lines max)
+   PULSE | PROJECT DASHBOARD
+   Complete stylesheet
    ========================================================== */
+
+
+/* ==========================================================
+   1. RESET
+   ========================================================== */
+
 *,
 *::before,
 *::after {
   box-sizing: border-box;
 }
+
 body {
   margin: 0;
 }
+
 img,
 svg {
   display: block;
   max-width: 100%;
 }
 
+
 /* ==========================================================
-   2. VARIABLES (design tokens, light theme)
-   Rule: raw colours and pixel values appear ONLY in this block.
+   2. VARIABLES (DESIGN TOKENS)
    ========================================================== */
+
 :root {
   color-scheme: light;
 
-  /* colours */
+  /* Colours */
   --bg: #f3f4f8;
   --surface: #ffffff;
   --text: #111827;
@@ -32,7 +43,7 @@ svg {
   --accent-contrast: #ffffff;
   --accent-tint: #eef2ff;
 
-  /* status colours (text on its own background) */
+  /* Status colours */
   --success: #166534;
   --success-bg: #dcfce7;
   --warning: #92400e;
@@ -40,11 +51,11 @@ svg {
   --danger: #991b1b;
   --danger-bg: #fee2e2;
 
-  /* fonts */
+  /* Fonts */
   --font-heading: "Manrope", system-ui, sans-serif;
   --font-body: "Inter", system-ui, sans-serif;
 
-  /* spacing scale */
+  /* Spacing */
   --space-1: 4px;
   --space-2: 8px;
   --space-3: 12px;
@@ -54,18 +65,21 @@ svg {
   --space-7: 48px;
   --space-8: 64px;
 
-  /* shape and layout */
+  /* Shape and layout */
   --radius-card: 12px;
+  --radius-nav: 8px;
   --radius-pill: 999px;
+  --border-width: 1px;
   --sidebar-width: 240px;
-  /* add more tokens here as you need them (chart height, avatar size, ...) */
 }
 
+
 /* ==========================================================
-   3. DARK THEME (same variable names, new values)
-   Must come AFTER the light :root block. Stretch goal.
+   3. DARK THEME (STRETCH GOAL)
    ========================================================== */
-/* @media (prefers-color-scheme: dark) {
+
+/*
+@media (prefers-color-scheme: dark) {
   :root {
     --bg: #0f1117;
     --surface: #181b24;
@@ -76,11 +90,14 @@ svg {
     --accent-contrast: #0f1117;
     --accent-tint: #23264a;
   }
-} */
+}
+*/
+
 
 /* ==========================================================
-   4. BASE (plain elements, no classes)
+   4. BASE STYLES
    ========================================================== */
+
 body {
   background: var(--bg);
   color: var(--text);
@@ -100,14 +117,21 @@ a {
   color: inherit;
 }
 
+button,
+input {
+  font: inherit;
+}
+
 :focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
 
+
 /* ==========================================================
    5. LAYOUT HELPERS
    ========================================================== */
+
 .visually-hidden {
   position: absolute;
   width: 1px;
@@ -117,35 +141,471 @@ a {
   white-space: nowrap;
 }
 
-/* ==========================================================
-   6. COMPONENTS (one block each, mobile styles first)
-   Style them in this order, committing after each:
-   app shell > sidebar/top bar > page header > stats > chart
-   > tasks table > badges > activity
-   ========================================================== */
-
-/* --- App shell (page grid) --- */
-
-/* --- Sidebar / top bar --- */
-
-/* --- Page header --- */
-
-/* --- Stats --- */
-
-/* --- Chart --- */
-
-/* --- Tasks table --- */
-
-/* --- Badges --- */
-
-/* --- Activity --- */
 
 /* ==========================================================
-   7. MEDIA QUERIES (mobile-first, min-width only)
-   Breakpoints: 768px (tablet), 1024px (desktop)
+   6. APP SHELL (PAGE GRID)
    ========================================================== */
-@media (min-width: 768px) {
+
+.app {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto 1fr;
+  grid-template-areas:
+    "sidebar"
+    "main";
+  min-height: 100vh;
 }
 
+.site-header {
+  grid-area: sidebar;
+}
+
+.main {
+  grid-area: main;
+  min-width: 0;
+  padding: var(--space-4);
+}
+
+
+/* ==========================================================
+   7. SIDEBAR / TOP BAR
+   ========================================================== */
+
+.site-header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  padding: var(--space-4);
+  background: var(--surface);
+  border-bottom: var(--border-width) solid var(--border);
+}
+
+
+/* Logo */
+
+.logo {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-decoration: none;
+  color: var(--accent);
+}
+
+
+/* Navigation */
+
+.main-nav {
+  width: 100%;
+}
+
+.nav-list {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  overflow-x: auto;
+}
+
+.nav-list a {
+  display: block;
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-nav);
+  color: var(--text-muted);
+  text-decoration: none;
+  font-size: 0.875rem;
+  font-weight: 500;
+  white-space: nowrap;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.nav-list a[aria-current="page"] {
+  background: var(--accent-tint);
+  color: var(--accent);
+}
+
+.nav-list a:hover {
+  background: var(--accent-tint);
+  color: var(--accent);
+}
+
+
+/* ==========================================================
+   8. PAGE HEADER
+   ========================================================== */
+
+.page-header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  margin-bottom: var(--space-6);
+}
+
+.page-header h1 {
+  font-size: 1.75rem;
+  font-weight: 700;
+}
+
+
+/* Search */
+
+.search {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.search input {
+  width: 100%;
+  min-width: 0;
+  padding: var(--space-3);
+  border: var(--border-width) solid var(--border);
+  border-radius: var(--radius-nav);
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+}
+
+.search input:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+
+/* Avatar */
+
+.avatar {
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  flex-shrink: 0;
+  border-radius: var(--radius-pill);
+  background: var(--accent-tint);
+  color: var(--accent);
+  font-weight: 700;
+}
+
+
+/* ==========================================================
+   9. STATS
+   ========================================================== */
+
+.stats-section {
+  margin-bottom: var(--space-6);
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-4);
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.stat {
+  padding: var(--space-5);
+  background: var(--surface);
+  border: var(--border-width) solid var(--border);
+  border-radius: var(--radius-card);
+}
+
+.stat-label {
+  display: block;
+  margin-bottom: var(--space-2);
+  color: var(--text-muted);
+  font-size: 0.875rem;
+}
+
+.stat-value {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 1.75rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.stat-note {
+  display: block;
+  margin-top: var(--space-2);
+  color: var(--text-muted);
+  font-size: 0.8125rem;
+}
+
+
+/* ==========================================================
+   10. WEEKLY CHART
+   ========================================================== */
+
+.chart-section {
+  padding: var(--space-5);
+  margin-bottom: var(--space-6);
+  background: var(--surface);
+  border: var(--border-width) solid var(--border);
+  border-radius: var(--radius-card);
+}
+
+.chart-section h2 {
+  margin-bottom: var(--space-5);
+  font-size: 1.125rem;
+}
+
+.chart {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: var(--space-2);
+  height: 13rem;
+}
+
+.chart-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.chart-bar {
+  width: 65%;
+  max-width: 2rem;
+  height: var(--bar-height, 50%);
+  min-height: var(--space-2);
+  border-radius: var(--radius-pill);
+  background: var(--accent-tint);
+  transition: background-color 0.2s ease;
+}
+
+.chart-bar:hover {
+  background: var(--accent);
+}
+
+.chart-bar-peak {
+  background: var(--accent);
+}
+
+.chart-day {
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+
+/* ==========================================================
+   11. TASKS TABLE
+   ========================================================== */
+
+.tasks-section {
+  margin-bottom: var(--space-6);
+  padding: var(--space-5);
+  background: var(--surface);
+  border: var(--border-width) solid var(--border);
+  border-radius: var(--radius-card);
+}
+
+.tasks-section h2 {
+  margin-bottom: var(--space-4);
+  font-size: 1.125rem;
+}
+
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.tasks-table {
+  width: 100%;
+  min-width: 36rem;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.tasks-table th,
+.tasks-table td {
+  padding: var(--space-3);
+  border-bottom: var(--border-width) solid var(--border);
+  white-space: nowrap;
+}
+
+.tasks-table th {
+  color: var(--text-muted);
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+.tasks-table td {
+  font-size: 0.875rem;
+}
+
+.tasks-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.tasks-table tbody tr:hover {
+  background: var(--bg);
+}
+
+
+/* ==========================================================
+   12. STATUS BADGES
+   ========================================================== */
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-pill);
+  font-size: 0.75rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.badge-success {
+  background: var(--success-bg);
+  color: var(--success);
+}
+
+.badge-warning {
+  background: var(--warning-bg);
+  color: var(--warning);
+}
+
+.badge-danger {
+  background: var(--danger-bg);
+  color: var(--danger);
+}
+
+
+/* ==========================================================
+   13. RECENT ACTIVITY
+   ========================================================== */
+
+.activity {
+  padding: var(--space-5);
+  margin-bottom: var(--space-6);
+  background: var(--surface);
+  border: var(--border-width) solid var(--border);
+  border-radius: var(--radius-card);
+}
+
+.activity h2 {
+  margin-bottom: var(--space-4);
+  font-size: 1.125rem;
+}
+
+.activity-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.activity-list li {
+  padding-bottom: var(--space-4);
+  border-bottom: var(--border-width) solid var(--border);
+}
+
+.activity-list li:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.activity-list p {
+  margin: 0;
+  font-size: 0.875rem;
+}
+
+.activity-list time {
+  display: block;
+  margin-top: var(--space-1);
+  color: var(--text-muted);
+  font-size: 0.75rem;
+}
+
+
+/* ==========================================================
+   14. RESPONSIVE DESIGN
+   ========================================================== */
+
+
+/* TABLET: 768px AND ABOVE
+   ---------------------------------------------------------- */
+
+@media (min-width: 768px) {
+
+  .main {
+    padding: var(--space-6);
+  }
+
+  .page-header {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .search {
+    max-width: 20rem;
+  }
+
+  .stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+
+/* DESKTOP: 1024px AND ABOVE
+   ---------------------------------------------------------- */
+
 @media (min-width: 1024px) {
+
+  /* App shell */
+
+  .app {
+    grid-template-columns: var(--sidebar-width) minmax(0, 1fr);
+    grid-template-rows: 1fr;
+    grid-template-areas: "sidebar main";
+  }
+
+
+  /* Sidebar */
+
+  .site-header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--space-6);
+    padding: var(--space-5);
+    border-bottom: none;
+    border-right: var(--border-width) solid var(--border);
+  }
+
+  .nav-list {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .nav-list a {
+    width: 100%;
+  }
+
+
+  /* Main content */
+
+  .main {
+    padding: var(--space-7);
+  }
+
+
+  /* Stats */
+
+  .stats {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
 }
