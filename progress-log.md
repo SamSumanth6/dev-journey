@@ -26,7 +26,7 @@
 |---|---|---|
 | HTML/CSS Level 1 | Developer profile card | Done |
 | HTML/CSS Level 2 | Pricing page (flexbox, forms) | Done |
-| HTML/CSS Level 3 | CSS grid project | started |
+| HTML/CSS Level 3 | Project dashboard (CSS grid) | In progress |
 
 ## Sessions
 
@@ -49,7 +49,10 @@
 - **Full-stack:** finished and audited the pricing page. Rebuilt it mobile-first (stacked cards and form that become rows at 768px, `margin-top: auto` for pinned card buttons, design tokens as variables). Lighthouse Accessibility 100, W3C validator clean, contrast checked against WCAG AA, tested at 360, 768 and 1440px. Level 2 closed.
 
 ### 2026-12-14
-- **DSA, week 01 recap:** wrote brute-force and improved versions, with complexity notes and tests, for Contains Duplicate, Two Sum, Product of Array Except Self, reverse copy, add two numbers, character count and First Unique Character. Reviewed the patterns problems (frequency counter, multiple pointers, sliding window, divide and conquer). Answered the six pattern-spotting questions.
+- **DSA, week 01 recap:** wrote brute-force and improved versions, with complexity notes and tests, for Contains Duplicate, Two Sum, Product of Array Except Self, reverse copy, add two numbers, character count and First Unique Character. Went through every patterns problem (frequency counter, multiple pointers, sliding window, divide and conquer) with a brute-force and an improved version, and answered the six pattern-spotting questions. Collected all solutions, with explanations, in one file.
+
+### 2026-12-15
+- **Full-stack:** started Level 3, the project dashboard (CSS grid). Set up the project with a semantic HTML structure (page header, navigation, stats as a description list, an accessible bar chart, a data table with caption and column and row headers, an activity aside) and the CSS boilerplate with design tokens.
 
 ## Revisit
 - Memory check: Valid Anagram, Sum Zero and Max Subarray Sum, written with every solution file closed
