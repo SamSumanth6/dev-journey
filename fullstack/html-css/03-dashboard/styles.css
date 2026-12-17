@@ -558,16 +558,53 @@ input {
 /* TABLET: 768px AND ABOVE
    ---------------------------------------------------------- */
 
-@media (min-width: 768px) {
 
-  .main {
-    padding: var(--space-6);
+/* DESKTOP: 1024px AND ABOVE
+   ---------------------------------------------------------- */
+
+@media (min-width: 1024px) {
+
+  /* App shell */
+
+  .app {
+    grid-template-columns: var(--sidebar-width) minmax(0, 1fr);
+    grid-template-rows: 1fr;
+    grid-template-areas: "sidebar main";
   }
 
-  .stat {
+
+  /* Sidebar */
+
+  .site-header {
+    gap: var(--space-6);
     padding: var(--space-5);
+    border-bottom: none;
+    border-right: var(--border-width) solid var(--border);
+  }
+
+  .nav-list {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+
+  /* Main content grid */
+
+  .main {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    grid-template-areas:
+      "header header"
+      "stats stats"
+      "chart activity"
+      "tasks activity";
+  }
+
+
+  /* Page header */
+
+  .page-header {
+    grid-template-columns: minmax(0, 1fr) minmax(0, var(--search-width)) auto;
+    grid-template-areas: "title search avatar";
   }
 
 }
-
-
