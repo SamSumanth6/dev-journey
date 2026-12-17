@@ -26,7 +26,8 @@
 |---|---|---|
 | HTML/CSS Level 1 | Developer profile card | Done |
 | HTML/CSS Level 2 | Pricing page (flexbox, forms) | Done |
-| HTML/CSS Level 3 | Project dashboard (CSS grid) | In progress |
+| HTML/CSS Level 3 | Project dashboard (CSS grid) | Done |
+| HTML/CSS Level 4 | CSS variables, dark mode, animations | Not started |
 
 ## Sessions
 
@@ -53,6 +54,12 @@
 
 ### 2026-12-15
 - **Full-stack:** started Level 3, the project dashboard (CSS grid). Set up the project with a semantic HTML structure (page header, navigation, stats as a description list, an accessible bar chart, a data table with caption and column and row headers, an activity aside) and the CSS boilerplate with design tokens.
+
+### 2026-12-16
+- **Full-stack:** wrote the dashboard stylesheet: a page grid with named areas (sidebar and main), a sidebar that becomes a top bar on mobile, page header, stat cards, bar chart, tasks table, status badges and activity list. Tested it in the browser at four widths and fixed the layout bugs found: chart bar heights driven by a CSS variable, default margins on description lists, table row headers, and chart colour contrast.
+
+### 2026-12-17
+- **Full-stack:** completed the dashboard project. Added the main content grid (chart and tasks beside the activity list on desktop), stat cards that adapt with `auto-fit` and `minmax()`, a page header grid, and a table that scrolls inside its own box on phones. Mobile-first with breakpoints at 768px and 1024px. Level 3 closed.
 
 ## Revisit
 - Memory check: Valid Anagram, Sum Zero and Max Subarray Sum, written with every solution file closed
