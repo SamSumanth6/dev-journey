@@ -558,6 +558,18 @@ input {
 /* TABLET: 768px AND ABOVE
    ---------------------------------------------------------- */
 
+@media (min-width: 768px) {
+
+  .main {
+    padding: var(--space-6);
+  }
+
+  .stat {
+    padding: var(--space-5);
+  }
+
+}
+
 
 /* DESKTOP: 1024px AND ABOVE
    ---------------------------------------------------------- */
