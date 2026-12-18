@@ -10,9 +10,9 @@
 | 1 | Big O Notation | Done |
 | 2 | Analyzing Performance of Arrays and Objects | Done |
 | 3 | Problem Solving Approach | Done |
-| 4 | Problem Solving Patterns | Done |
-| 5 | Pattern Challenges | Not started |
-| 6 | Recursion | Not started |
+| 4 | Problem Solving Patterns (course §5) | Done |
+| 5 | Pattern Challenges (course §6) | Done |
+| 6 | Recursion (course §7 and §8) | Not started |
 
 ## DSA revision
 
@@ -55,13 +55,16 @@
 ### 2026-12-15
 - **Full-stack:** started Level 3, the project dashboard (CSS grid). Set up the project with a semantic HTML structure (page header, navigation, stats as a description list, an accessible bar chart, a data table with caption and column and row headers, an activity aside) and the CSS boilerplate with design tokens.
 
-### 2026-12-16
+### 2026-12-17
 - **Full-stack:** wrote the dashboard stylesheet: a page grid with named areas (sidebar and main), a sidebar that becomes a top bar on mobile, page header, stat cards, bar chart, tasks table, status badges and activity list. Tested it in the browser at four widths and fixed the layout bugs found: chart bar heights driven by a CSS variable, default margins on description lists, table row headers, and chart colour contrast.
 
-### 2026-12-17
-- **Full-stack:** completed the dashboard project. Added the main content grid (chart and tasks beside the activity list on desktop), stat cards that adapt with `auto-fit` and `minmax()`, a page header grid, and a table that scrolls inside its own box on phones. Mobile-first with breakpoints at 768px and 1024px. Level 3 closed.
+### 2026-12-18
+- **Full-stack:** completed the dashboard project. Added the main content grid (chart and tasks beside the activity list on desktop), stat cards that adapt with `auto-fit` and `minmax()`, a page header grid, and a table that scrolls inside its own box on phones. Mobile-first with breakpoints at 768px and 1024px. Lighthouse Accessibility, W3C validator and a WCAG contrast check all passed. Answered the CSS Grid interview questions. Level 3 closed.
+- **DSA:** completed the optional pattern challenges (course section 6): 13 exercises across frequency counter (same frequency, duplicates, construct note, find all duplicates, find pair), multiple pointers (average pair, subsequence), sliding window (max subarray sum, min subarray length, longest substring) and divide and conquer (count zeroes, sorted frequency, rotated array search).
 
 ## Revisit
-- Memory check: Valid Anagram, Sum Zero and Max Subarray Sum, written with every solution file closed
+- Memory check: Valid Anagram and Sum Zero, written with every solution file closed
+- Section 6 problems from memory (weekly revision)
 - Product of Array Except Self, rewritten from memory
 - Handbook entry covering HTML/CSS Levels 1 to 3
+- Extra patterns from the challenges, added to the Problem Solving Patterns handbook entry
