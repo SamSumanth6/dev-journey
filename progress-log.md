@@ -19,6 +19,8 @@
 | # | Topic | Status |
 |---|---|---|
 | 1 | Week 01 recap: all problems so far | Done |
+| 2 | Full recap, newest first, Day 1: Pattern Challenges | Done |
+| 3 | Full recap, newest first, Day 2: Patterns, Approach, Arrays and Objects, Big O | Planned |
 
 ## Full-stack
 
@@ -62,9 +64,13 @@
 - **Full-stack:** completed the dashboard project. Added the main content grid (chart and tasks beside the activity list on desktop), stat cards that adapt with `auto-fit` and `minmax()`, a page header grid, and a table that scrolls inside its own box on phones. Mobile-first with breakpoints at 768px and 1024px. Lighthouse Accessibility, W3C validator and a WCAG contrast check all passed. Answered the CSS Grid interview questions. Level 3 closed.
 - **DSA:** completed the optional pattern challenges (course section 6): 13 exercises across frequency counter (same frequency, duplicates, construct note, find all duplicates, find pair), multiple pointers (average pair, subsequence), sliding window (max subarray sum, min subarray length, longest substring) and divide and conquer (count zeroes, sorted frequency, rotated array search).
 
+### 2026-12-23
+- **DSA, full recap day 1:** worked through all 13 pattern challenge problems, newest first: divide and conquer (rotated array search, sorted frequency, count zeroes), sliding window (longest substring, minimum subarray length, maximum subarray sum), multiple pointers (subsequence, average pair) and frequency counter (find pair, find duplicates, construct note, duplicate arguments, same frequency). Reference solutions saved with plans, complexity notes and tests.
+
 ## Revisit
+- Redo from memory, files closed: rotated array search, longest substring, find pair
+- Full recap day 2: Patterns, Problem Solving Approach, Arrays and Objects, Big O
 - Memory check: Valid Anagram and Sum Zero, written with every solution file closed
-- Section 6 problems from memory (weekly revision)
 - Product of Array Except Self, rewritten from memory
 - Handbook entry covering HTML/CSS Levels 1 to 3
 - Extra patterns from the challenges, added to the Problem Solving Patterns handbook entry
